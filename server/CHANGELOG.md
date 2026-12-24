@@ -11022,7 +11022,7 @@ systemctl is-enabled minecraft mc-maintenance   # 应为 enabled / disabled
 | ViaVersion | 5.12.2 | **5.13.2** | GitHub 官方发布页 |
 | ViaBackwards | 5.12.2 | **5.13.2** | GitHub 官方发布页 |
 | Geyser-Spigot | 2.12.1 b1305 | **2.12.2 b1352** | geysermc.org 官方下载站 |
-| Floodgate | 2.2.5(11-04 装的) | **2.2.5 b143** | geysermc.org 官方下载站 |
+| Floodgate | 2.2.5 b141 | **2.2.5 b143** | geysermc.org 官方下载站 |
 
 **步骤**:
 1. 在服务器上下载 4 个文件,每个都用官方给的 sha256 核对,4/4 一致。
