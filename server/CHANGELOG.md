@@ -11040,3 +11040,34 @@ systemctl is-enabled minecraft mc-maintenance   # 应为 enabled / disabled
 **回滚**:先停服,删掉 `ViaVersion-5.13.2.jar` 和 `ViaBackwards-5.13.2.jar`,把备份目录里的 4 个旧 jar 拷回 plugins,再开服。
 
 🔴 **教训**:关服再久,游戏客户端也照常更新。所以开服前要先看启动日志里的 `newer plugin version` 和 `new Geyser update` 提醒,再用新版本的协议号 ping 一下。这两条提醒从 12-10、12-12 起每次启动都在报,当时没人看。
+
+---
+
+## 2026-12-31 21:14–21:25 JST 🎆 新增小游戏数据包 yangyang-games(跨年烟花 / 跑酷计时 / 躲猫猫)
+
+**为什么**:Owner 要给服务器加三个小游戏,赶在跨年用。数据包由 Windows 上的管理会话制作,这边负责安装和实测。
+
+**改了什么**:
+- 新增一个文件:`world/datapacks/yangyang-games.zip`(22,521 字节,sha256 `bc7707c55d9e7a8ba747d2477a13c0ce8a5034c2e71cd1e74a395ff886344d1c`,pack_format 61,对应服端 1.21.4)。源码在本仓库 `server/datapacks/yangyang-games/`。
+- **没有重启**。用 `minecraft:reload` 加载,启用的数据包从 9 个变成 10 个。加载那一分钟 TPS 掉到 18.1,随后回到 20。
+- 数据包自己新建的东西:计分项 `yg.var`、`yg.pk.*`(7 个)、触发器 `pk_back` `pk_quit` `pk_best` `hs_join` `hs_leave`,进度条 `yygames:hs`。安装前核对过,和原有计分项、进度条没有重名。
+- 没有改地图、出生点、权限和任何原有数据包。
+
+**怎么用**:
+- 玩家:`/trigger pk_back`(回检查点)、`/trigger pk_quit`、`/trigger pk_best`、`/trigger hs_join`(报名躲猫猫)、`/trigger hs_leave`。说明:`function yygames:help`。
+- 管理员,烟花:`function yygames:newyear/show`(放 60 秒)、`function yygames:newyear/start`(60 秒倒计时后放 3 分钟)、`function yygames:newyear/start_in {minutes:N}`、`function yygames:newyear/cancel`。
+- 管理员,跑酷:站在位置上执行 `parkour/set_start`、`parkour/set_checkpoint`、`parkour/set_finish`;`parkour/clear` 清掉标记,`parkour/reset_records` 清成绩。**跑酷的起点、终点目前还没有摆**,要摆好才能玩。
+- 管理员,躲猫猫:至少 2 人报名后,站在场地中心执行 `hideseek/start`;`hideseek/stop` 提前结束。活动范围是中心 80 格以内。
+
+**验证**(用 AI 一家当测试对象,没有动真人角色):
+- 加载后的日志里没有 ERROR、没有加载失败。
+- 烟花:`newyear/show` 后计数器正常递减,场上同时有 12~14 枚烟花;`cancel` 后停止,没有残留标记。实测放了约 10 秒。
+- 跑酷:起点自动开始、检查点计数、终点结算、个人最好成绩和全服纪录都生效。测完已清掉标记和成绩。
+- 躲猫猫:0 人报名时拒绝开局;2 人报名后开局,随机选出抓捕者、进度条显示、抓捕者致盲;`stop` 后状态、进度条、致盲、标记全部清除。测完两人已退出报名。
+- **没测到的**:躲猫猫的"碰到即被抓"和 30 秒后放人、跨年倒计时走到 0 点的那一下。这几样要真人在场或等足时间。
+
+**回滚**:删掉 `world/datapacks/yangyang-games.zip`,执行 `minecraft:reload`。想连计分项一起清:`scoreboard objectives remove` 上面列的那些,再 `bossbar remove yygames:hs`。安装前的整个 datapacks 文件夹备份在服务器管理账号主目录下的 `datapacks-backup-20261231-before-yygames.tgz`(17MB,已验证可读)。
+
+🔴 **教训**:
+- 控制台里的 `reload` 和 `kill` 被插件接管了。`reload` 会去重载全部插件,必须写 `minecraft:reload`;`kill @e[...]` 会报 `Player not found`,必须写 `minecraft:kill`。数据包函数内部不受影响。
+- 跑酷的起点和终点不能摆在 1.5 格以内。测试时两个标记叠在一起,"完成了跑酷"的全服提示连刷了约 2 秒才被清掉。摆场地时两点要拉开;数据包里以后可以加一条保护。
