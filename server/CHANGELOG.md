@@ -11103,3 +11103,22 @@ systemctl is-enabled minecraft mc-maintenance   # 应为 enabled / disabled
 🔴 **注意**:
 - 跑酷场**没有圈领地保护**,生存模式的玩家能拆方块。要保护需要管理员在游戏里圈一块管理领地。
 - 控制台里直接写 `tp` 走的是插件的传送;要原版行为写 `minecraft:tp` 或放在 `execute ... run` 后面。
+
+---
+
+## 2026-12-31 21:39 JST 📌 QQ 群号常驻屏幕右侧(不用按 Tab)
+
+**为什么**:Owner 要 QQ 群号不按 Tab 也能一直看到。9-27 起右侧看板是关掉的(Owner 当时嫌挡画面),群号只在按住 Tab 的名单底部。
+
+**改了什么**:
+- `/usr/local/sbin/gen_tab.py`:在默认的 `"tab"` 模式下,如果填了 QQ 群号,右侧看板改为**开启且只留一行群号**(加标题共两行);没填群号时仍然关闭。其余内容(金币、领地、坐标、老麦说明、网址、群号)照旧留在 Tab 名单底部。
+- 重新生成后 `plugins/TAB/config.yml` 里 `scoreboard.enabled: true`,`lines` 只有 `QQ群: <群号>` 一行。
+- 改的是生成脚本的默认行为,所以以后在后台「看板设置」页保存,也不会把它冲掉;在那一页改群号,右侧会跟着变。
+
+**怎么生效的**:往 `/var/lib/mc-panel/tab.req` 写 `go`(和后台同一条路)→ 重新生成 → `tab reload`。没有重启。日志:`[TAB] Successfully reloaded`,无报错。
+
+**验证**:生成日志 `gen_tab OK ... lines=1 mode=tab`;配置文件内容核对无误。**没验证到的**:游戏画面里的实际观感(要真人看一眼)。
+
+**玩家自己想关**:`/sb` 可以各自隐藏右侧看板。
+
+**回滚**:把 `/var/backups/minecraft/tab-20261231-qq-sidebar/` 里的 `gen_tab.py` 拷回 `/usr/local/sbin/`,再往 `tab.req` 写 `go`。
