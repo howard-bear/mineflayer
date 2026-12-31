@@ -42,7 +42,7 @@ def checkpoint(dx,dz,dy,block,title,sub,accent,hard=False):
     cps.append((x+1,y+1,z))
     cur=(x+2,y,z); curtop=y+1
 # ---------------- lobby ----------------
-LX,LY,LZ=6767,110,9178
+LX,LY,LZ=6767,240,9178
 fill(6762,LY,9173,6771,LY,9183,"smooth_quartz")
 fill(6762,LY,9173,6771,LY,9173,"quartz_bricks"); fill(6762,LY,9183,6771,LY,9183,"quartz_bricks"); fill(6762,LY,9173,6762,LY,9183,"quartz_bricks")
 fill(6762,LY+1,9173,6771,LY+1,9173,"white_stained_glass_pane"); fill(6762,LY+1,9183,6771,LY+1,9183,"white_stained_glass_pane"); fill(6762,LY+1,9174,6762,LY+1,9182,"white_stained_glass_pane")
@@ -129,10 +129,10 @@ sb(x+5,y+1,z+1,"redstone_block"); sign(x+5,y+2,z+1,[{"text":"回出生点","colo
 FIN=(x+1,y+1,z); BACK2=(x+5,y+1,z+1); maxx=x+6
 for (lx,ly,lz) in lights: s(f"setblock {lx} {ly} {lz} light[level=15] keep")
 open('cmds_build.txt','w').write("\n".join(cmds)+"\n")
-post=[W+f"positioned {START[0]} {START[1]} {START[2]} run function yygames:parkour/set_start"]
-for c in cps: post.append(W+f"positioned {c[0]} {c[1]} {c[2]} run function yygames:parkour/set_checkpoint")
-post.append(W+f"positioned {FIN[0]} {FIN[1]} {FIN[2]} run function yygames:parkour/set_finish")
-post.append(W+'summon interaction 6765.5 111 9180.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}')
+post=[W.replace(" run "," ")+f"positioned {START[0]} {START[1]} {START[2]} run function yygames:parkour/set_start"]
+for c in cps: post.append(W.replace(" run "," ")+f"positioned {c[0]} {c[1]} {c[2]} run function yygames:parkour/set_checkpoint")
+post.append(W.replace(" run "," ")+f"positioned {FIN[0]} {FIN[1]} {FIN[2]} run function yygames:parkour/set_finish")
+post.append(W+'summon interaction 6765.5 %d 9180.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}' % (LY+1))
 post.append(W+f'summon interaction {BACK2[0]}.5 {BACK2[1]} {BACK2[2]}.5 {{width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}}')
 open('cmds_post.txt','w').write("\n".join(post)+"\n")
 ys=[b[1] for b in allblocks]; zs=[b[2] for b in allblocks]
