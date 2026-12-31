@@ -1,0 +1,12 @@
+execute in minecraft:overworld run summon interaction 6696.5 285 9184.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}
+execute in minecraft:overworld run summon interaction 6721.5 263 9210.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}
+execute in minecraft:overworld run summon interaction 6655.5 241 9171.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}
+execute in minecraft:overworld run setblock 11 65 21 prismarine_bricks
+execute in minecraft:overworld run setblock 11 66 21 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"高空跳水\", \"color\": \"aqua\", \"bold\": true}","\"右键点我传送\"","\"High Dive\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"高空跳水\", \"color\": \"aqua\", \"bold\": true}","\"右键点我传送\"","\"High Dive\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run summon interaction 11.5 65 21.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.godive"]}
+execute in minecraft:overworld run setblock 11 65 23 orange_concrete
+execute in minecraft:overworld run setblock 11 66 23 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"踩踩消失\", \"color\": \"gold\", \"bold\": true}","\"右键点我传送\"","\"地板会消失!\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"踩踩消失\", \"color\": \"gold\", \"bold\": true}","\"右键点我传送\"","\"地板会消失!\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run summon interaction 11.5 65 23.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.gofloor"]}
+execute in minecraft:overworld run setblock 11 65 25 mossy_stone_bricks
+execute in minecraft:overworld run setblock 11 66 25 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"迷宫\", \"color\": \"green\", \"bold\": true}","\"右键点我传送\"","\"Maze / 迷路\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"迷宫\", \"color\": \"green\", \"bold\": true}","\"右键点我传送\"","\"Maze / 迷路\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run summon interaction 11.5 65 25.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.gomaze"]}
