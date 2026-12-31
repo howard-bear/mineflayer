@@ -1,0 +1,14 @@
+execute in minecraft:overworld run setblock 11 65 27 blue_ice
+execute in minecraft:overworld run setblock 11 66 27 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"冰上划船\", \"color\": \"aqua\", \"bold\": true}","\"右键点我传送\"","\"Ice Boat Race\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"冰上划船\", \"color\": \"aqua\", \"bold\": true}","\"右键点我传送\"","\"Ice Boat Race\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 11 65 29 target
+execute in minecraft:overworld run setblock 11 66 29 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"射箭靶场\", \"color\": \"gold\", \"bold\": true}","\"右键点我传送\"","\"Archery\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"射箭靶场\", \"color\": \"gold\", \"bold\": true}","\"右键点我传送\"","\"Archery\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 11 65 31 slime_block
+execute in minecraft:overworld run setblock 11 66 31 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"弹跳床\", \"color\": \"green\", \"bold\": true}","\"右键点我传送\"","\"Trampoline\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"弹跳床\", \"color\": \"green\", \"bold\": true}","\"右键点我传送\"","\"Trampoline\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run summon interaction 6652.5 241 9246.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.boatget"]}
+execute in minecraft:overworld run summon interaction 6660.5 241 9243.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}
+execute in minecraft:overworld run summon interaction 6791.5 241 9253.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.arcbow"]}
+execute in minecraft:overworld run summon interaction 6791.5 241 9267.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}
+execute in minecraft:overworld run summon interaction 6783.5 241 9295.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}
+execute in minecraft:overworld run summon interaction 11.5 65 27.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.goboat"]}
+execute in minecraft:overworld run summon interaction 11.5 65 29.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.goarc"]}
+execute in minecraft:overworld run summon interaction 11.5 65 31.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.gotramp"]}

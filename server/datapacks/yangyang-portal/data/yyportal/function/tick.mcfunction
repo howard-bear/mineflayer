@@ -19,12 +19,30 @@ execute as @e[type=interaction,tag=yp.gomaze] if data entity @s interaction run 
 execute as @e[type=interaction,tag=yp.gomaze] if data entity @s attack run function yyportal:go_maze_hit
 tag @a[tag=yp.inpark] add yp.tmp
 tag @a[x=6650,y=200,z=9160,dx=80,dy=100,dz=65] remove yp.tmp
+tag @a[x=6645,y=200,z=9235,dx=195,dy=130,dz=80] remove yp.tmp
 scoreboard players add @a[tag=yp.tmp] yp.out 1
 scoreboard players set @a[tag=yp.inpark,tag=!yp.tmp] yp.out 0
 effect give @a[tag=yp.inpark,tag=!yp.tmp] minecraft:resistance 2 255 true
-tag @a[tag=yp.tmp,scores={yp.out=100..}] remove yp.inpark
+execute as @a[tag=yp.tmp,scores={yp.out=100..}] run function yyportal:leave_park
 tag @a[tag=yp.tmp] remove yp.tmp
 execute as @a[tag=yp.inpark,x=6700,y=239,z=9168,dx=20,dy=2,dz=20] at @s run function yyportal:dive/land
 function yyportal:floor/tick
 function yyportal:maze/tick
 execute as @a[tag=yp.inpark,gamemode=!creative,gamemode=!spectator,x=6650,y=200,z=9160,dx=80,dy=34,dz=65] run function yyportal:park_fall
+# ---- 游乐园二区(冰上划船 / 射箭 / 弹跳床) ----
+execute as @e[type=interaction,tag=yp.goboat] if data entity @s interaction run function yyportal:go_boat
+execute as @e[type=interaction,tag=yp.goboat] if data entity @s attack run function yyportal:go_boat_hit
+execute as @e[type=interaction,tag=yp.goarc] if data entity @s interaction run function yyportal:go_arc
+execute as @e[type=interaction,tag=yp.goarc] if data entity @s attack run function yyportal:go_arc_hit
+execute as @e[type=interaction,tag=yp.gotramp] if data entity @s interaction run function yyportal:go_tramp
+execute as @e[type=interaction,tag=yp.gotramp] if data entity @s attack run function yyportal:go_tramp_hit
+execute as @e[type=interaction,tag=yp.boatget] if data entity @s interaction run function yyportal:boat/get
+execute as @e[type=interaction,tag=yp.boatget] if data entity @s attack run function yyportal:boat/get_hit
+execute as @e[type=interaction,tag=yp.arcbow] if data entity @s interaction run function yyportal:arc/get
+execute as @e[type=interaction,tag=yp.arcbow] if data entity @s attack run function yyportal:arc/get_hit
+function yyportal:boat/tick
+function yyportal:arc/tick
+function yyportal:tramp/tick
+execute as @a[tag=yp.inpark,gamemode=!creative,gamemode=!spectator,x=6645,y=200,z=9235,dx=195,dy=34,dz=80] run function yyportal:park2_fall
+scoreboard players add #c40 yp.var 1
+execute if score #c40 yp.var matches 40.. run function yyportal:sweep
