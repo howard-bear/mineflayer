@@ -11328,3 +11328,31 @@ systemctl is-enabled minecraft mc-maintenance   # 应为 enabled / disabled
 ## 2026-12-31 23:43 JST 🎙️ 跨年夜由小麦一家替服主招呼大家
 
 Owner 在日本,北京时间零点是日本凌晨 1 点,他要睡了,让小麦一家替他。做法:管理账号下后台脚本 `~/ny-host.sh`(源码 `server/scoreboard/ny-host.sh`),到点用 Essentials 的 `sudo <名字> c:<话>` 让三个 AI 玩家在聊天里说话:日本零点、跨年前 30/15/10/5/1 分钟、零点后的祝福和服主的话、烟花放完后的晚安。说过的话记在 `~/ny-host.log`,跑完自己退出。倒计时和烟花本身是数据包自动的,不依赖这个脚本。23:42 试发过一句,正常。
+
+---
+
+## 2027-01-01 00:02 JST 📱 手机版同时开新式(NetherNet)和老式(RakNet)两种连接
+
+**出了什么事**:12-31 晚有大陆玩家一直进不来(先报 U-000,后来一直停在"连接外部服务器")。把当晚"经香港"的改动退回后仍然进不来,说明不是那次改动的问题。
+
+**怎么查的**:
+- 设置和改动前的备份逐字一致;从大陆 10 个测点测信令口(TCP 19132),经香港和直连各 10/10 能连。
+- 服务器上没有 tcpdump,用一个只统计"协议/方向/来源网段/包数"的小脚本监听手机端口 90 秒:看到有来源在发 **RakNet 的 Open Connection Request 1**(老式连接请求),另有经香港来的 RakNet ping,服务器**一个都没有回**。
+- 原因:11-04 为了让 26.60 以后的新版手机能进,把 Geyser 设成了 `transport: nethernet`,也就是**只开新式**。还在用 RakNet 的客户端(旧版本、部分电脑版和主机版)从那天起就连不上,列表里也刷不出人数和延迟。
+
+**改了什么**(`plugins/Geyser-Spigot/config.yml`,改前备份在 `/var/backups/minecraft/geyser-20270101-transport-both/`):
+- `transport: nethernet` → `transport: both`
+- `webrtc-port: 0` → `webrtc-port: 19133`(两种方式不能共用一个 UDP 端口:老式留在 19132,新式的数据口挪到 19133;新式客户端从信令里拿到这个端口,玩家填的地址和端口不变)
+- 游戏服务器防火墙:`ufw allow 19133/udp`(注释 "Minecraft Bedrock NetherNet data 2027-01-01")。Owner 当面授权("你自己搞")。
+- 00:02:28 通知后重启,00:03:18 启动完成(40.4 秒);重启后立刻按时钟校准了跨年倒计时。
+
+**验证**:
+- 启动日志:`Started Geyser on UDP port 19132`、`Built-in signaling started ..., with NetherNet on UDP port 19133`,STUN 把本机映射到 19133。三个口都在监听。
+- 从日本用 RakNet ping 测 `cn.laogaiphoto.com` / `hk.v2good.com` / `mc.laogaiphoto.com`:各 15/15 有回应(经香港约 113 毫秒,直连 23 毫秒),能读到服务器名和在线人数。模拟老式握手第一步,经香港和直连都收到"接受"(回应类型 6)。
+- 新式信令口照常(HTTP 404 即正常)。唯一的 ERROR 仍是老的 MCCinema Metrics。TPS 20,AI 一家自动回来。
+- **附带好处**:老式连接走 `cn.laogaiphoto.com` 时,数据确实经香港中转(香港那台本来就转发 19132 的 UDP),对大陆的老式客户端是真加速。
+- **没验证到**:那位玩家本人是否进得来(改完后的几分钟里没有新的连接尝试);新版手机改用 19133 后是否正常(需要真机进一次)。
+
+**回滚**:把备份的 config.yml 拷回、`ufw delete allow 19133/udp`、重启。
+
+**顺带发现**:`hk.laogaiphoto.com` 这个域名不存在。能用的是 `cn.laogaiphoto.com`(经香港)、`mc.laogaiphoto.com`(直连)、`hk.v2good.com`(经香港)。
