@@ -1,0 +1,99 @@
+execute in minecraft:overworld run fill 6649 240 9249 6771 240 9311 quartz_bricks
+execute in minecraft:overworld run fill 6650 240 9250 6770 240 9310 blue_ice
+execute in minecraft:overworld run fill 6657 240 9257 6763 241 9303 snow_block
+execute in minecraft:overworld run fill 6649 241 9249 6771 241 9249 quartz_bricks
+execute in minecraft:overworld run fill 6649 241 9311 6771 241 9311 quartz_bricks
+execute in minecraft:overworld run fill 6649 241 9249 6649 241 9311 quartz_bricks
+execute in minecraft:overworld run fill 6771 241 9249 6771 241 9311 quartz_bricks
+execute in minecraft:overworld run fill 6655 241 9249 6657 241 9249 air
+execute in minecraft:overworld run setblock 6690 241 9252 snow_block
+execute in minecraft:overworld run setblock 6705 241 9254 snow_block
+execute in minecraft:overworld run setblock 6720 241 9252 snow_block
+execute in minecraft:overworld run setblock 6735 241 9254 snow_block
+execute in minecraft:overworld run setblock 6730 241 9308 snow_block
+execute in minecraft:overworld run setblock 6715 241 9306 snow_block
+execute in minecraft:overworld run setblock 6700 241 9308 snow_block
+execute in minecraft:overworld run setblock 6685 241 9306 snow_block
+execute in minecraft:overworld run fill 6665 241 9249 6665 244 9249 red_concrete
+execute in minecraft:overworld run fill 6665 242 9257 6665 244 9257 red_concrete
+execute in minecraft:overworld run fill 6665 245 9249 6665 245 9257 red_concrete
+execute in minecraft:overworld run fill 6710 242 9303 6710 244 9303 blue_concrete
+execute in minecraft:overworld run fill 6710 241 9311 6710 244 9311 blue_concrete
+execute in minecraft:overworld run fill 6710 245 9303 6710 245 9311 blue_concrete
+execute in minecraft:overworld run fill 6650 243 9250 6770 243 9310 light[level=15] replace air
+execute in minecraft:overworld run fill 6650 240 9241 6662 240 9248 smooth_quartz
+execute in minecraft:overworld run fill 6650 241 9241 6662 241 9241 white_stained_glass_pane
+execute in minecraft:overworld run fill 6650 241 9242 6650 241 9248 white_stained_glass_pane
+execute in minecraft:overworld run fill 6662 241 9242 6662 241 9248 white_stained_glass_pane
+execute in minecraft:overworld run setblock 6653 240 9244 sea_lantern
+execute in minecraft:overworld run setblock 6659 240 9244 sea_lantern
+execute in minecraft:overworld run fill 6650 243 9241 6662 243 9248 light[level=15] replace air
+execute in minecraft:overworld run setblock 6658 241 9247 oak_sign[rotation=8]{front_text:{messages:["{\"text\": \"冰上划船\", \"color\": \"aqua\", \"bold\": true}","\"右键木板领一条船\"","\"坐上去沿赛道跑一圈\"","\"过红门开始计时\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"冰上划船\", \"color\": \"aqua\", \"bold\": true}","\"右键木板领一条船\"","\"坐上去沿赛道跑一圈\"","\"过红门开始计时\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6652 241 9246 oak_planks
+execute in minecraft:overworld run setblock 6652 242 9246 oak_sign[rotation=8]{front_text:{messages:["{\"text\": \"领一条船\", \"color\": \"gold\", \"bold\": true}","\"右键点我\"","\"船会出现在赛道上\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"领一条船\", \"color\": \"gold\", \"bold\": true}","\"右键点我\"","\"船会出现在赛道上\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6660 241 9243 redstone_block
+execute in minecraft:overworld run setblock 6660 242 9243 oak_sign[rotation=8]{front_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run fill 6790 240 9250 6796 240 9270 smooth_quartz
+execute in minecraft:overworld run fill 6796 241 9250 6796 241 9270 oak_fence
+execute in minecraft:overworld run fill 6790 241 9250 6795 241 9250 white_stained_glass_pane
+execute in minecraft:overworld run fill 6790 241 9270 6795 241 9270 white_stained_glass_pane
+execute in minecraft:overworld run fill 6790 241 9251 6790 241 9269 white_stained_glass_pane
+execute in minecraft:overworld run setblock 6793 240 9255 sea_lantern
+execute in minecraft:overworld run setblock 6793 240 9265 sea_lantern
+execute in minecraft:overworld run fill 6790 243 9250 6796 243 9270 light[level=15] replace air
+execute in minecraft:overworld run setblock 6808 242 9254 target
+execute in minecraft:overworld run fill 6808 240 9254 6808 241 9254 oak_fence
+execute in minecraft:overworld run setblock 6808 243 9254 sea_lantern
+execute in minecraft:overworld run setblock 6808 243 9260 target
+execute in minecraft:overworld run fill 6808 241 9260 6808 242 9260 oak_fence
+execute in minecraft:overworld run setblock 6808 244 9260 sea_lantern
+execute in minecraft:overworld run setblock 6808 242 9266 target
+execute in minecraft:overworld run fill 6808 240 9266 6808 241 9266 oak_fence
+execute in minecraft:overworld run setblock 6808 243 9266 sea_lantern
+execute in minecraft:overworld run setblock 6818 244 9252 target
+execute in minecraft:overworld run fill 6818 242 9252 6818 243 9252 oak_fence
+execute in minecraft:overworld run setblock 6818 245 9252 sea_lantern
+execute in minecraft:overworld run setblock 6818 246 9260 target
+execute in minecraft:overworld run fill 6818 244 9260 6818 245 9260 oak_fence
+execute in minecraft:overworld run setblock 6818 247 9260 sea_lantern
+execute in minecraft:overworld run setblock 6818 244 9268 target
+execute in minecraft:overworld run fill 6818 242 9268 6818 243 9268 oak_fence
+execute in minecraft:overworld run setblock 6818 245 9268 sea_lantern
+execute in minecraft:overworld run setblock 6828 247 9256 target
+execute in minecraft:overworld run fill 6828 245 9256 6828 246 9256 oak_fence
+execute in minecraft:overworld run setblock 6828 248 9256 sea_lantern
+execute in minecraft:overworld run setblock 6828 250 9260 target
+execute in minecraft:overworld run fill 6828 248 9260 6828 249 9260 oak_fence
+execute in minecraft:overworld run setblock 6828 251 9260 sea_lantern
+execute in minecraft:overworld run setblock 6828 248 9264 target
+execute in minecraft:overworld run fill 6828 246 9264 6828 247 9264 oak_fence
+execute in minecraft:overworld run setblock 6828 249 9264 sea_lantern
+execute in minecraft:overworld run setblock 6794 241 9258 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"射箭靶场\", \"color\": \"gold\", \"bold\": true}","\"右键木桶领弓箭\"","\"离开时弓箭会收回\"","\"Archery / 弓道\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"射箭靶场\", \"color\": \"gold\", \"bold\": true}","\"右键木桶领弓箭\"","\"离开时弓箭会收回\"","\"Archery / 弓道\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6794 241 9262 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"得分\", \"color\": \"gold\", \"bold\": true}","{\"text\": \"近靶 +1\", \"color\": \"green\"}","{\"text\": \"中靶 +3\", \"color\": \"yellow\"}","{\"text\": \"远靶 +5\", \"color\": \"red\"}"],has_glowing_text:1b},back_text:{messages:["{\"text\": \"得分\", \"color\": \"gold\", \"bold\": true}","{\"text\": \"近靶 +1\", \"color\": \"green\"}","{\"text\": \"中靶 +3\", \"color\": \"yellow\"}","{\"text\": \"远靶 +5\", \"color\": \"red\"}"],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6791 241 9253 barrel
+execute in minecraft:overworld run setblock 6791 242 9253 oak_sign[rotation=12]{front_text:{messages:["{\"text\": \"领弓箭\", \"color\": \"gold\", \"bold\": true}","\"右键点我\"","\"箭射不完\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"领弓箭\", \"color\": \"gold\", \"bold\": true}","\"右键点我\"","\"箭射不完\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6791 241 9267 redstone_block
+execute in minecraft:overworld run setblock 6791 242 9267 oak_sign[rotation=12]{front_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run fill 6789 240 9284 6805 240 9300 smooth_quartz
+execute in minecraft:overworld run fill 6790 240 9285 6804 240 9299 slime_block
+execute in minecraft:overworld run fill 6789 241 9284 6805 243 9284 lime_stained_glass
+execute in minecraft:overworld run fill 6789 241 9300 6805 243 9300 lime_stained_glass
+execute in minecraft:overworld run fill 6789 241 9284 6789 243 9300 lime_stained_glass
+execute in minecraft:overworld run fill 6805 241 9284 6805 243 9300 lime_stained_glass
+execute in minecraft:overworld run fill 6789 241 9291 6789 243 9293 air
+execute in minecraft:overworld run fill 6790 244 9285 6804 244 9299 light[level=15] replace air
+execute in minecraft:overworld run fill 6782 240 9288 6788 240 9296 smooth_quartz
+execute in minecraft:overworld run fill 6782 241 9288 6788 241 9288 white_stained_glass_pane
+execute in minecraft:overworld run fill 6782 241 9296 6788 241 9296 white_stained_glass_pane
+execute in minecraft:overworld run fill 6782 241 9289 6782 241 9295 white_stained_glass_pane
+execute in minecraft:overworld run setblock 6785 240 9292 sea_lantern
+execute in minecraft:overworld run fill 6782 243 9288 6788 243 9296 light[level=15] replace air
+execute in minecraft:overworld run fill 6783 241 9290 6783 259 9290 quartz_pillar
+execute in minecraft:overworld run fill 6783 260 9289 6792 260 9291 smooth_quartz
+execute in minecraft:overworld run setblock 6784 260 9290 air
+execute in minecraft:overworld run fill 6784 241 9290 6784 260 9290 ladder[facing=east]
+execute in minecraft:overworld run fill 6783 261 9289 6783 261 9291 white_stained_glass_pane
+execute in minecraft:overworld run fill 6783 263 9289 6792 263 9291 light[level=15] replace air
+execute in minecraft:overworld run setblock 6787 241 9289 oak_sign[rotation=0]{front_text:{messages:["{\"text\": \"弹跳床\", \"color\": \"green\", \"bold\": true}","\"走进去跳一跳\"","\"爬梯子从高台跳下\"","\"弹得更高!\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"弹跳床\", \"color\": \"green\", \"bold\": true}","\"走进去跳一跳\"","\"爬梯子从高台跳下\"","\"弹得更高!\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6783 241 9295 redstone_block
+execute in minecraft:overworld run setblock 6783 242 9295 oak_sign[rotation=12]{front_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b}}
