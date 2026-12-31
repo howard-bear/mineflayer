@@ -1,0 +1,7 @@
+execute in minecraft:overworld positioned 6770 113 9178 run function yygames:parkour/set_start
+execute in minecraft:overworld positioned 6782 114 9181 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 6783 115 9184 run function yygames:parkour/set_finish
+execute in minecraft:overworld run summon interaction 6765.5 111 9180.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}
+execute in minecraft:overworld run setblock 11 65 13 emerald_block
+execute in minecraft:overworld run setblock 11 66 13 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"跑酷场\", \"color\": \"green\", \"bold\": true}","\"右键点我传送\"","\"Parkour / パルクール\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"跑酷场\", \"color\": \"green\", \"bold\": true}","\"右键点我传送\"","\"Parkour / パルクール\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run summon interaction 11.5 65 13.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.go"]}

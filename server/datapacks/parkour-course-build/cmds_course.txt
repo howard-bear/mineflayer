@@ -1,0 +1,55 @@
+execute in minecraft:overworld run fill 6764 110 9172 6797 110 9198 grass_block
+execute in minecraft:overworld run fill 6764 110 9172 6797 110 9172 smooth_stone
+execute in minecraft:overworld run fill 6764 111 9172 6797 113 9172 glass
+execute in minecraft:overworld run fill 6764 110 9198 6797 110 9198 smooth_stone
+execute in minecraft:overworld run fill 6764 111 9198 6797 113 9198 glass
+execute in minecraft:overworld run fill 6764 110 9172 6764 110 9198 smooth_stone
+execute in minecraft:overworld run fill 6764 111 9172 6764 113 9198 glass
+execute in minecraft:overworld run fill 6797 110 9172 6797 110 9198 smooth_stone
+execute in minecraft:overworld run fill 6797 111 9172 6797 113 9198 glass
+execute in minecraft:overworld run setblock 6768 110 9175 sea_lantern
+execute in minecraft:overworld run setblock 6768 110 9182 sea_lantern
+execute in minecraft:overworld run setblock 6768 110 9189 sea_lantern
+execute in minecraft:overworld run setblock 6768 110 9196 sea_lantern
+execute in minecraft:overworld run setblock 6775 110 9175 sea_lantern
+execute in minecraft:overworld run setblock 6775 110 9182 sea_lantern
+execute in minecraft:overworld run setblock 6775 110 9189 sea_lantern
+execute in minecraft:overworld run setblock 6775 110 9196 sea_lantern
+execute in minecraft:overworld run setblock 6782 110 9175 sea_lantern
+execute in minecraft:overworld run setblock 6782 110 9182 sea_lantern
+execute in minecraft:overworld run setblock 6782 110 9189 sea_lantern
+execute in minecraft:overworld run setblock 6782 110 9196 sea_lantern
+execute in minecraft:overworld run setblock 6789 110 9175 sea_lantern
+execute in minecraft:overworld run setblock 6789 110 9182 sea_lantern
+execute in minecraft:overworld run setblock 6789 110 9189 sea_lantern
+execute in minecraft:overworld run setblock 6789 110 9196 sea_lantern
+execute in minecraft:overworld run setblock 6796 110 9175 sea_lantern
+execute in minecraft:overworld run setblock 6796 110 9182 sea_lantern
+execute in minecraft:overworld run setblock 6796 110 9189 sea_lantern
+execute in minecraft:overworld run setblock 6796 110 9196 sea_lantern
+execute in minecraft:overworld run fill 6769 111 9177 6771 111 9179 lime_concrete
+execute in minecraft:overworld run setblock 6769 112 9177 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"跑酷起点\", \"color\": \"green\", \"bold\": true}","\"START / スタート\"","{\"text\": \"沿彩色方块往前跳\"}","\"/trigger pk_back\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"跑酷起点\", \"color\": \"green\", \"bold\": true}","\"START / スタート\"","{\"text\": \"沿彩色方块往前跳\"}","\"/trigger pk_back\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6770 112 9178 red_concrete
+execute in minecraft:overworld run setblock 6773 112 9178 orange_concrete
+execute in minecraft:overworld run setblock 6776 112 9178 yellow_concrete
+execute in minecraft:overworld run setblock 6779 112 9178 lime_concrete
+execute in minecraft:overworld run setblock 6782 112 9178 light_blue_concrete
+execute in minecraft:overworld run setblock 6785 112 9178 cyan_concrete
+execute in minecraft:overworld run setblock 6785 113 9181 blue_concrete
+execute in minecraft:overworld run setblock 6782 113 9181 purple_concrete
+execute in minecraft:overworld run setblock 6779 113 9181 magenta_concrete
+execute in minecraft:overworld run setblock 6776 113 9181 pink_concrete
+execute in minecraft:overworld run setblock 6773 113 9181 red_concrete
+execute in minecraft:overworld run setblock 6770 113 9181 orange_concrete
+execute in minecraft:overworld run setblock 6770 114 9184 yellow_concrete
+execute in minecraft:overworld run setblock 6773 114 9184 lime_concrete
+execute in minecraft:overworld run setblock 6776 114 9184 light_blue_concrete
+execute in minecraft:overworld run setblock 6779 114 9184 cyan_concrete
+execute in minecraft:overworld run setblock 6782 114 9184 blue_concrete
+execute in minecraft:overworld run fill 6781 113 9180 6783 113 9182 smooth_stone
+execute in minecraft:overworld run setblock 6782 114 9182 oak_sign[rotation=0]{front_text:{messages:["{\"text\": \"加油! 一半啦\", \"color\": \"gold\"}","\"Halfway\"","\"がんばれ\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"加油! 一半啦\", \"color\": \"gold\"}","\"Halfway\"","\"がんばれ\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run fill 6782 114 9183 6784 114 9185 gold_block
+execute in minecraft:overworld run setblock 6784 115 9184 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"你赢了!\", \"color\": \"gold\", \"bold\": true}","\"YOU WIN! 勝利!\"","\"再来一次?\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"你赢了!\", \"color\": \"gold\", \"bold\": true}","\"YOU WIN! 勝利!\"","\"再来一次?\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6784 115 9185 sea_lantern
+execute in minecraft:overworld run setblock 6765 111 9180 redstone_block
+execute in minecraft:overworld run setblock 6765 112 9180 oak_sign[rotation=12]{front_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b}}
