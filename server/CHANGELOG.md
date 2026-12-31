@@ -11238,7 +11238,7 @@ systemctl is-enabled minecraft mc-maintenance   # 应为 enabled / disabled
 
 ---
 
-## 2026-12-31 约 22:56–23:15 JST 🎡 新增三个小项目:高空跳水 / 踩踩消失 / 迷宫(yangyang-portal v6)
+## 2026-12-31 约 22:56–23:05 JST 🎡 新增三个小项目:高空跳水 / 踩踩消失 / 迷宫(yangyang-portal v6)
 
 **为什么**:Owner 说"多搞点项目,杂七杂八的都行"。三个都是自己设计的玩法,从出生点点方块进入。
 
@@ -11266,7 +11266,7 @@ systemctl is-enabled minecraft mc-maintenance   # 应为 enabled / disabled
 
 ---
 
-## 2026-12-31 约 23:20–23:40 JST 🎡 游乐园二区:冰上划船赛道 / 射箭靶场 / 弹跳床(yangyang-portal v7)
+## 2026-12-31 约 23:06–23:19 JST 🎡 游乐园二区:冰上划船赛道 / 射箭靶场 / 弹跳床(yangyang-portal v7)
 
 **为什么**:Owner 点名要这三样。
 
