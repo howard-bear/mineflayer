@@ -1,0 +1,13 @@
+[Unit]
+Description=Minecraft join-flood guard (per-IP connection rate limit + block list)
+After=network-pre.target ufw.service
+Wants=network-pre.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/mcguard.sh start
+ExecStop=/usr/local/sbin/mcguard.sh stop
+
+[Install]
+WantedBy=multi-user.target
