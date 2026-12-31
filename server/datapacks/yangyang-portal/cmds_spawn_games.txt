@@ -1,0 +1,10 @@
+execute in minecraft:overworld run setblock 11 65 15 gold_block
+execute in minecraft:overworld run setblock 11 66 15 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"躲猫猫 · 报名\", \"color\": \"gold\", \"bold\": true}","\"右键点我报名\"","\"Hide & Seek\"","\"/trigger hs_leave 退出\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"躲猫猫 · 报名\", \"color\": \"gold\", \"bold\": true}","\"右键点我报名\"","\"Hide & Seek\"","\"/trigger hs_leave 退出\""],has_glowing_text:1b}}
+execute in minecraft:overworld run summon interaction 11.5 65 15.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.hsjoin"]}
+execute in minecraft:overworld run setblock 11 65 17 lapis_block
+execute in minecraft:overworld run setblock 11 66 17 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"躲猫猫 · 开始\", \"color\": \"aqua\", \"bold\": true}","\"至少 2 人报名\"","\"右键点我开局\"","\"30 秒躲 · 5 分钟抓\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"躲猫猫 · 开始\", \"color\": \"aqua\", \"bold\": true}","\"至少 2 人报名\"","\"右键点我开局\"","\"30 秒躲 · 5 分钟抓\""],has_glowing_text:1b}}
+execute in minecraft:overworld run summon interaction 11.5 65 17.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.hsstart"]}
+execute in minecraft:overworld run setblock 11 65 19 glowstone
+execute in minecraft:overworld run setblock 11 66 19 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"放烟花\", \"color\": \"light_purple\", \"bold\": true}","\"右键点我\"","\"Fireworks / 花火\"","\"放 60 秒\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"放烟花\", \"color\": \"light_purple\", \"bold\": true}","\"右键点我\"","\"Fireworks / 花火\"","\"放 60 秒\""],has_glowing_text:1b}}
+execute in minecraft:overworld run summon interaction 11.5 65 19.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.fw"]}
+execute in minecraft:overworld run summon marker 8.5 65 15.5 {Tags:["yp.hsarena"]}
