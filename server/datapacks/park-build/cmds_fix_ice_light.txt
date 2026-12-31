@@ -1,0 +1,10 @@
+execute in minecraft:overworld run fill 6700 239 9168 6720 240 9188 water replace ice
+execute in minecraft:overworld run fill 6700 239 9168 6720 240 9188 water replace frosted_ice
+execute in minecraft:overworld run fill 6700 241 9168 6720 241 9188 air replace snow
+execute in minecraft:overworld run fill 6700 241 9168 6720 241 9188 light[level=15] replace air
+execute in minecraft:overworld run fill 6694 286 9168 6711 286 9188 light[level=15] replace air
+execute in minecraft:overworld run fill 6700 240 9200 6714 241 9214 water replace ice
+execute in minecraft:overworld run fill 6700 242 9200 6714 242 9214 light[level=15] replace air
+execute in minecraft:overworld run fill 6716 264 9203 6722 264 9211 light[level=15] replace air
+execute in minecraft:overworld run fill 6653 242 9165 6659 242 9173 light[level=15] replace air
+execute in minecraft:overworld run fill 6691 242 9196 6693 242 9198 light[level=15] replace air
