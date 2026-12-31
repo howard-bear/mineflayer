@@ -1,0 +1,7 @@
+execute in minecraft:overworld positioned 6773 111 9178 run function yygames:parkour/set_start
+execute in minecraft:overworld positioned 6812 114 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 6848 123 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 6891 121 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 6947 123 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 6989 126 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 7048 131 9178 run function yygames:parkour/set_finish
