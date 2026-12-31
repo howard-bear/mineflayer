@@ -9,4 +9,6 @@ execute if score @s yp.bt < #btrec yp.var run tellraw @a [{"text":"🏆 ","color
 execute if score @s yp.bt < #btrec yp.var run scoreboard players operation #btrec yp.var = @s yp.bt
 playsound minecraft:entity.player.levelup master @s ~ ~ ~ 1 1
 tag @s remove yp.bt.half
+scoreboard players add @s yp.total 10
+tellraw @s {"text":"总分 +10","color":"gold"}
 scoreboard players set @s yp.bt 1

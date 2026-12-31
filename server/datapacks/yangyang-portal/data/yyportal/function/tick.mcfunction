@@ -46,3 +46,6 @@ function yyportal:tramp/tick
 execute as @a[tag=yp.inpark,gamemode=!creative,gamemode=!spectator,x=6645,y=200,z=9235,dx=195,dy=34,dz=80] run function yyportal:park2_fall
 scoreboard players add #c40 yp.var 1
 execute if score #c40 yp.var matches 40.. run function yyportal:sweep
+# ---- 总分:跑酷通关 +50(起跑过的人踏上终点岛) ----
+tag @a[tag=yg.pk.run] add yp.pkseen
+execute as @a[tag=yp.pkseen,x=7047,y=260,z=9175,dx=6,dy=4,dz=6] run function yyportal:pk_done
