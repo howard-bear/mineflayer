@@ -11365,3 +11365,35 @@ Owner 在日本,北京时间零点是日本凌晨 1 点,他要睡了,让小麦�
 00:06 发现(`~/ny-host.log` 不存在、`ps` 里没有这个脚本),改用 `nohup setsid bash ~/ny-host.sh` 重新启动,用 `ps -eo args` 确认在跑,并补发了一句。北京零点前 30 分钟起的各句不受影响。
 
 🔴 **教训**:`pkill -f X` / `pgrep -f X` 会匹配到"包含 X 的这条命令本身"(尤其是经 ssh 远程执行时整条命令都在一个 shell 的命令行里)。核对后台任务用 `ps -eo pid,etime,args | grep '[n]y-host'` 这类写法,并看它自己的日志有没有按时写。
+
+---
+
+## 2027-01-01 08:35–08:45 JST 📱 给旧版手机(基岩 26.0–26.3x)另开一个"旧版专用入口"(**待真人验证**)
+
+**为什么**:那位一直进不来的玩家,00:10 其实已经连到服务器了,被拒的原因是 `Outdated Bedrock client`(主入口的 Geyser 2.12.2 只认 26.40–26.71)。Owner 说"试一试"。
+
+**做法**:不动主入口,另起一个**独立进程**的旧版 Geyser。
+- 程序:Geyser-Standalone **2.10.1 build 1184**(官方下载站,sha256 `782ea012…f6d316` 已核对)。按 jar 里的映射文件看,它支持 26.0 / 26.10 / 26.20 / 26.30 系列(官方记录到 26.33)。2.11.0 起就砍掉了 26.30 以下,所以选它。
+- 位置:游戏服务器 `/opt/geyser-legacy/`(属主 minecraft),systemd 单元 `geyser-legacy.service`(已 enable,`-Xmx768M`,`MemoryMax=1200M`)。它以 Java 客户端身份连本机的游戏端口,版本差由服务器上的 ViaVersion 兜。
+- 设置(`/opt/geyser-legacy/config.yml`,相对默认只改了这些):基岩监听口换成一个新的 UDP 口(具体数字看这个文件,不写在这里)、`java.address` 指向本机、`auth-type: floodgate`、关掉更新提示和统计上报。`key.pem` 从 `plugins/floodgate/` 拷了一份(权限 600)。
+- 防火墙:游戏服务器 `ufw allow <新口>/udp`(注释 "Minecraft Bedrock legacy entry (old clients) 2027-01-01")。
+- 香港中转机:另起一个 `mc-relay-legacy.service`(同一个 realm 程序,单独的 `/opt/mc-relay/legacy.toml`,只转这个新口的 UDP),`ufw allow <新口>/udp`。**原来的 `mc-relay` 没有重启、配置没改。**
+- 游戏服务器**没有重启**。
+
+**备份**:游戏服务器 `/var/backups/minecraft/geyser-legacy-20270101/`(ufw 规则);香港 `/var/backups/mc-relay-legacy-20270101/`(ufw 规则 + 原 relay 配置)。
+
+**验证**:
+- 旧入口启动日志干净(`Started Geyser on UDP port …`,无 ERROR),占内存约 340 MB;主服务器 TPS 20。
+- 从日本 RakNet ping:直连 5/5(约 10 毫秒)、经香港的两个域名各 5/5(约 106–109 毫秒),回包里版本显示 26.33、在线人数透传正常;模拟握手第一步得到 0x06(接受)。主入口同时复测照常(26.71)。
+- **没验证到**:真的旧版手机能不能一路进到游戏里(Floodgate 验证、ViaVersion 翻译这两步只有真机能测);也不知道那位玩家具体是哪个版本——如果比 26.0 还旧,或者是网易版,这个入口也救不了。
+
+**已知代价**:走旧入口的玩家看不到比他版本新的方块/物品(会显示成替代品);这个旧程序不再有更新;主服务器以后大升级时它很可能失效。
+
+**回滚**(都不需要重启游戏服务器):
+```
+# 游戏服务器
+systemctl disable --now geyser-legacy && ufw delete allow <新口>/udp
+# 香港中转机
+systemctl disable --now mc-relay-legacy && ufw delete allow <新口>/udp
+```
+文件留着不删也不影响任何东西。
