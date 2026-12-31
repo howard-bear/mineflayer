@@ -9,3 +9,4 @@ scoreboard objectives add yp.arc dummy
 scoreboard objectives add yp.h dummy
 scoreboard objectives add yp.hb dummy
 scoreboard players set #2 yp.var 2
+scoreboard objectives add yp.total dummy

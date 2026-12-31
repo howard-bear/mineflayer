@@ -1,0 +1,8 @@
+[Unit]
+Description=Yangyang park leaderboard on spawn screen (maps)
+After=minecraft.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/yy-scoreboard.py
+Nice=10
