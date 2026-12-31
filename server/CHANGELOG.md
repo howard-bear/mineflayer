@@ -11122,3 +11122,28 @@ systemctl is-enabled minecraft mc-maintenance   # 应为 enabled / disabled
 **玩家自己想关**:`/sb` 可以各自隐藏右侧看板。
 
 **回滚**:把 `/var/backups/minecraft/tab-20261231-qq-sidebar/` 里的 `gen_tab.py` 拷回 `/usr/local/sbin/`,再往 `tab.req` 写 `go`。
+
+---
+
+## 2026-12-31 22:09–22:11 JST 📱 手机版(基岩 NetherNet)改为经香港中转(已重启;**待真人验证**)
+
+**为什么**:大陆手机玩家反馈"延迟高到没法玩"(登录花了两分半、动作迟迟不生效)。查到的原因:
+- 新版基岩(26.60 起)走 NetherNet。香港中转只转了"信令"(TCP 19132),信令里告诉手机的数据地址却是日本服务器本机的公网地址(`advertise-addresses: []` + `stun-discovery: true` 自动发现的)。所以**游戏数据是大陆直连日本,绕过了香港**。
+- 证据:服务器日志里该玩家的来源地址是他自己的大陆移动地址,而不是香港中转机的地址。
+- 线路实测(公开测量服务,大陆多测点):经香港 12~68 毫秒、电信联通基本不丢包;直连日本多为 170~300 毫秒,移动/电信多个测点丢包 17%~33%。
+- Java 版不受影响,一直经香港 mc-router。
+
+**改了什么**:`plugins/Geyser-Spigot/config.yml` 一行:
+`advertise-addresses: []` → `advertise-addresses: ["cn.laogaiphoto.com"]`
+香港中转机上原本就有把 19132 的 UDP 和 TCP 都转到日本的转发(realm),没有改动。
+
+**重启**:22:10:13 先全服通知 + `save-all flush`,再 `systemctl restart minecraft`;22:11:09 启动完成(44 秒)。当时在线只有 Owner 和 AI 一家。
+
+**验证**:
+- 启动日志:`Advertised address cn.laogaiphoto.com resolves to <香港中转机>`,`Built-in signaling started`。
+- 全日志只有 1 条 ERROR,是以前就有的 MCCinema Metrics。TPS 20。AI 一家三口自动回来。11 个数据包都在,跑酷倒计时变量保持原值。
+- 🔴 **没验证到、且有一个疑点**:重启后服务器本机 UDP 19132 **没有在监听**(本机探测返回"拒绝连接"),而改动前是在监听的。可能是改成指定地址后不再做 STUN 探测、要等有手机连进来才打开;也可能是这个改法让数据端口没起来。**必须有真人用手机(走 cn.laogaiphoto.com 或 hk.v2good.com)进一次服才能确认。** 进得来且服务器看到的来源是香港中转机地址 = 成功。
+
+**副作用**:所有手机玩家(包括在日本的)数据都绕香港,日本本地手机延迟约多 0.1 秒;服务器看到的手机玩家来源地址都会是香港中转机(同 Java 版经香港的情况)。
+
+**回滚**:把 `/var/backups/minecraft/geyser-20261231-advertise-hk/config.yml` 拷回 `plugins/Geyser-Spigot/config.yml`(属主 minecraft),再重启一次。
