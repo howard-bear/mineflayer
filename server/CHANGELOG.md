@@ -11426,3 +11426,22 @@ systemctl disable --now mc-relay-legacy && ufw delete allow <新口>/udp
 **效果估计**:同一个地址每分钟最多进 10 个,昨晚那种 1175 个要两小时才灌得完。**挡不住**换很多地址来灌的;真遇到还是先开白名单。
 
 **回滚**:`systemctl disable --now mcguard`(规则立刻撤掉)。改参数:编辑 `/etc/mcguard.conf` 后 `systemctl restart mcguard`。
+
+---
+
+## 2027-01-01 约 09:55 JST 🧹 12-31 假人灌服留下的垃圾存档移走(不是删除)
+
+**做了什么**:把 **1207 个**假账号(大波直连 1175 + 经香港入口的五小波 32)留下的 **4828 个文件**(约 4.8MB)从服务器目录移到备份目录。Owner 看过清单后同意("移走")。**没有重启。**
+
+**判定标准**:只在 12-31 18:55–19:34 出现过;0 聊天 0 指令;小波那 32 个逐个核对过进服 20 秒内就断开。同时段的真人、白名单里的名字都不在内。
+
+**移了哪些**(按离线 UUID 对应到文件):`world/playerdata/*.dat`、`world/stats/*.json`、`world/advancements/*.json`、`plugins/Essentials/userdata/*.yml`,各 1207 份。
+**没动**:nLogin / LuckPerms / Jobs / LushRewards 的数据库(整库文件,不能按人挑)。
+
+**去向**:`/var/backups/minecraft/junk-accounts-20261231/`,保持原来的相对路径;同目录有 `names.txt`(名字)和 `files.txt`(路径清单)。
+
+**验证**:移动 4828、缺失 0;`world/playerdata` 1321 → 114,Essentials `userdata` 1277 → 70;移完日志无新 ERROR,TPS 20。
+
+**放回去**:在 `/opt/minecraft` 下把备份目录里的 `world/`、`plugins/` 按原路径拷回即可,不用重启。
+
+**顺带发现(没改)**:小波进服时 GriefPrevention 以"该地址刚被封禁玩家用过"为由自动封了 18 个账号(全是假账号,无真人被误封,`banned-ips` 里也没有中转机)。但经香港入口的玩家在游戏服务器看来共用一个地址,这个自动连坐将来可能误封真人新玩家,需要时再评估关掉。
