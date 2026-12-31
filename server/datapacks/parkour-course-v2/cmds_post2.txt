@@ -1,7 +1,9 @@
-execute in minecraft:overworld positioned 6773 111 9178 run function yygames:parkour/set_start
-execute in minecraft:overworld positioned 6812 114 9178 run function yygames:parkour/set_checkpoint
-execute in minecraft:overworld positioned 6848 123 9178 run function yygames:parkour/set_checkpoint
-execute in minecraft:overworld positioned 6891 121 9178 run function yygames:parkour/set_checkpoint
-execute in minecraft:overworld positioned 6947 123 9178 run function yygames:parkour/set_checkpoint
-execute in minecraft:overworld positioned 6989 126 9178 run function yygames:parkour/set_checkpoint
-execute in minecraft:overworld positioned 7048 131 9178 run function yygames:parkour/set_finish
+execute in minecraft:overworld positioned 6773 241 9178 run function yygames:parkour/set_start
+execute in minecraft:overworld positioned 6812 244 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 6848 253 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 6891 251 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 6947 253 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 6989 256 9178 run function yygames:parkour/set_checkpoint
+execute in minecraft:overworld positioned 7048 261 9178 run function yygames:parkour/set_finish
+execute in minecraft:overworld run summon interaction 6765.5 241 9180.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}
+execute in minecraft:overworld run summon interaction 7052.5 261 9179.5 {width:1.3f,height:2.3f,response:1b,Tags:["yp.back"]}

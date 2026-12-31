@@ -1,0 +1,222 @@
+execute in minecraft:overworld run fill 6762 110 9173 6771 110 9183 air
+execute in minecraft:overworld run fill 6762 110 9173 6771 110 9173 air
+execute in minecraft:overworld run fill 6762 110 9183 6771 110 9183 air
+execute in minecraft:overworld run fill 6762 110 9173 6762 110 9183 air
+execute in minecraft:overworld run fill 6762 111 9173 6771 111 9173 air
+execute in minecraft:overworld run fill 6762 111 9183 6771 111 9183 air
+execute in minecraft:overworld run fill 6762 111 9174 6762 111 9182 air
+execute in minecraft:overworld run setblock 6764 110 9175 air
+execute in minecraft:overworld run setblock 6764 110 9181 air
+execute in minecraft:overworld run setblock 6769 110 9175 air
+execute in minecraft:overworld run setblock 6769 110 9181 air
+execute in minecraft:overworld run setblock 6765 111 9180 air
+execute in minecraft:overworld run setblock 6765 112 9180 air
+execute in minecraft:overworld run setblock 6770 111 9176 air
+execute in minecraft:overworld run setblock 6770 111 9180 air
+execute in minecraft:overworld run fill 6772 110 9177 6774 110 9179 air
+execute in minecraft:overworld run setblock 6776 110 9178 air
+execute in minecraft:overworld run setblock 6778 110 9178 air
+execute in minecraft:overworld run setblock 6781 110 9178 air
+execute in minecraft:overworld run setblock 6783 110 9179 air
+execute in minecraft:overworld run setblock 6786 111 9179 air
+execute in minecraft:overworld run setblock 6788 111 9178 air
+execute in minecraft:overworld run setblock 6791 111 9177 air
+execute in minecraft:overworld run setblock 6794 112 9177 air
+execute in minecraft:overworld run setblock 6796 112 9179 air
+execute in minecraft:overworld run setblock 6799 112 9179 air
+execute in minecraft:overworld run setblock 6802 113 9180 air
+execute in minecraft:overworld run setblock 6804 113 9178 air
+execute in minecraft:overworld run setblock 6808 113 9178 air
+execute in minecraft:overworld run setblock 6811 113 9178 air
+execute in minecraft:overworld run fill 6811 113 9176 6813 113 9180 air
+execute in minecraft:overworld run setblock 6812 113 9178 air
+execute in minecraft:overworld run fill 6811 114 9176 6811 117 9176 air
+execute in minecraft:overworld run fill 6811 114 9180 6811 117 9180 air
+execute in minecraft:overworld run fill 6811 118 9176 6811 118 9180 air
+execute in minecraft:overworld run setblock 6812 114 9180 air
+execute in minecraft:overworld run setblock 6816 113 9178 air
+execute in minecraft:overworld run fill 6819 113 9178 6819 117 9178 air
+execute in minecraft:overworld run fill 6818 114 9178 6818 117 9178 air
+execute in minecraft:overworld run setblock 6822 116 9178 air
+execute in minecraft:overworld run setblock 6824 116 9180 air
+execute in minecraft:overworld run fill 6827 116 9180 6827 119 9180 air
+execute in minecraft:overworld run fill 6826 117 9180 6826 119 9180 air
+execute in minecraft:overworld run setblock 6829 118 9178 air
+execute in minecraft:overworld run setblock 6832 118 9178 air
+execute in minecraft:overworld run setblock 6835 119 9177 air
+execute in minecraft:overworld run fill 6838 119 9177 6838 124 9177 air
+execute in minecraft:overworld run fill 6837 120 9177 6837 124 9177 air
+execute in minecraft:overworld run setblock 6841 122 9178 air
+execute in minecraft:overworld run setblock 6844 122 9178 air
+execute in minecraft:overworld run setblock 6847 122 9178 air
+execute in minecraft:overworld run fill 6847 122 9176 6849 122 9180 air
+execute in minecraft:overworld run setblock 6848 122 9178 air
+execute in minecraft:overworld run fill 6847 123 9176 6847 126 9176 air
+execute in minecraft:overworld run fill 6847 123 9180 6847 126 9180 air
+execute in minecraft:overworld run fill 6847 127 9176 6847 127 9180 air
+execute in minecraft:overworld run setblock 6848 123 9180 air
+execute in minecraft:overworld run fill 6851 118 9177 6853 118 9179 air
+execute in minecraft:overworld run setblock 6856 118 9178 air
+execute in minecraft:overworld run setblock 6859 118 9179 air
+execute in minecraft:overworld run setblock 6862 118 9179 air
+execute in minecraft:overworld run setblock 6865 119 9178 air
+execute in minecraft:overworld run setblock 6868 119 9178 air
+execute in minecraft:overworld run fill 6871 116 9178 6873 116 9180 air
+execute in minecraft:overworld run setblock 6876 117 9179 air
+execute in minecraft:overworld run setblock 6879 117 9177 air
+execute in minecraft:overworld run setblock 6881 118 9177 air
+execute in minecraft:overworld run setblock 6884 119 9178 air
+execute in minecraft:overworld run setblock 6887 119 9178 air
+execute in minecraft:overworld run setblock 6890 120 9178 air
+execute in minecraft:overworld run fill 6890 120 9176 6892 120 9180 air
+execute in minecraft:overworld run setblock 6891 120 9178 air
+execute in minecraft:overworld run fill 6890 121 9176 6890 124 9176 air
+execute in minecraft:overworld run fill 6890 121 9180 6890 124 9180 air
+execute in minecraft:overworld run fill 6890 125 9176 6890 125 9180 air
+execute in minecraft:overworld run setblock 6891 121 9180 air
+execute in minecraft:overworld run fill 6895 120 9178 6899 120 9178 air
+execute in minecraft:overworld run fill 6903 120 9178 6907 120 9178 air
+execute in minecraft:overworld run fill 6910 121 9179 6914 121 9179 air
+execute in minecraft:overworld run fill 6918 121 9179 6922 121 9179 air
+execute in minecraft:overworld run fill 6925 121 9177 6929 121 9177 air
+execute in minecraft:overworld run fill 6933 121 9177 6937 121 9177 air
+execute in minecraft:overworld run setblock 6940 122 9177 air
+execute in minecraft:overworld run setblock 6943 122 9178 air
+execute in minecraft:overworld run setblock 6946 122 9178 air
+execute in minecraft:overworld run fill 6946 122 9176 6948 122 9180 air
+execute in minecraft:overworld run setblock 6947 122 9178 air
+execute in minecraft:overworld run fill 6946 123 9176 6946 126 9176 air
+execute in minecraft:overworld run fill 6946 123 9180 6946 126 9180 air
+execute in minecraft:overworld run fill 6946 127 9176 6946 127 9180 air
+execute in minecraft:overworld run setblock 6947 123 9180 air
+execute in minecraft:overworld run setblock 6950 122 9178 air
+execute in minecraft:overworld run setblock 6952 122 9178 air
+execute in minecraft:overworld run setblock 6954 122 9179 air
+execute in minecraft:overworld run setblock 6956 123 9178 air
+execute in minecraft:overworld run setblock 6959 123 9178 air
+execute in minecraft:overworld run setblock 6962 123 9177 air
+execute in minecraft:overworld run setblock 6965 123 9177 air
+execute in minecraft:overworld run setblock 6967 124 9178 air
+execute in minecraft:overworld run setblock 6970 124 9178 air
+execute in minecraft:overworld run setblock 6973 124 9178 air
+execute in minecraft:overworld run setblock 6975 125 9178 air
+execute in minecraft:overworld run setblock 6978 125 9179 air
+execute in minecraft:overworld run setblock 6980 125 9179 air
+execute in minecraft:overworld run setblock 6982 125 9178 air
+execute in minecraft:overworld run setblock 6985 125 9178 air
+execute in minecraft:overworld run setblock 6988 125 9178 air
+execute in minecraft:overworld run fill 6988 125 9176 6990 125 9180 air
+execute in minecraft:overworld run setblock 6989 125 9178 air
+execute in minecraft:overworld run fill 6988 126 9176 6988 129 9176 air
+execute in minecraft:overworld run fill 6988 126 9180 6988 129 9180 air
+execute in minecraft:overworld run fill 6988 130 9176 6988 130 9180 air
+execute in minecraft:overworld run setblock 6989 126 9180 air
+execute in minecraft:overworld run fill 6994 125 9178 6996 125 9178 air
+execute in minecraft:overworld run fill 7001 125 9178 7003 125 9178 air
+execute in minecraft:overworld run fill 7006 126 9179 7008 126 9179 air
+execute in minecraft:overworld run setblock 7011 126 9179 air
+execute in minecraft:overworld run setblock 7013 127 9179 air
+execute in minecraft:overworld run setblock 7015 128 9178 air
+execute in minecraft:overworld run setblock 7017 129 9178 air
+execute in minecraft:overworld run fill 7021 129 9178 7023 129 9178 air
+execute in minecraft:overworld run fill 7028 129 9178 7030 129 9178 air
+execute in minecraft:overworld run setblock 7033 129 9179 air
+execute in minecraft:overworld run setblock 7036 130 9178 air
+execute in minecraft:overworld run setblock 7038 130 9178 air
+execute in minecraft:overworld run setblock 7040 130 9178 air
+execute in minecraft:overworld run setblock 7043 130 9178 air
+execute in minecraft:overworld run fill 7047 130 9178 7047 130 9178 air
+execute in minecraft:overworld run fill 7047 130 9175 7053 130 9181 air
+execute in minecraft:overworld run fill 7049 130 9177 7051 130 9179 air
+execute in minecraft:overworld run setblock 7050 130 9178 air
+execute in minecraft:overworld run fill 7047 131 9175 7047 133 9175 air
+execute in minecraft:overworld run setblock 7047 134 9175 air
+execute in minecraft:overworld run fill 7047 131 9181 7047 133 9181 air
+execute in minecraft:overworld run setblock 7047 134 9181 air
+execute in minecraft:overworld run fill 7053 131 9175 7053 133 9175 air
+execute in minecraft:overworld run setblock 7053 134 9175 air
+execute in minecraft:overworld run fill 7053 131 9181 7053 133 9181 air
+execute in minecraft:overworld run setblock 7053 134 9181 air
+execute in minecraft:overworld run setblock 7052 131 9177 air
+execute in minecraft:overworld run setblock 7052 131 9179 air
+execute in minecraft:overworld run setblock 7052 132 9179 air
+execute in minecraft:overworld run fill 6773 113 9178 6773 113 9178 air replace light
+execute in minecraft:overworld run fill 6776 113 9178 6776 113 9178 air replace light
+execute in minecraft:overworld run fill 6778 113 9178 6778 113 9178 air replace light
+execute in minecraft:overworld run fill 6781 113 9178 6781 113 9178 air replace light
+execute in minecraft:overworld run fill 6783 113 9179 6783 113 9179 air replace light
+execute in minecraft:overworld run fill 6786 114 9179 6786 114 9179 air replace light
+execute in minecraft:overworld run fill 6788 114 9178 6788 114 9178 air replace light
+execute in minecraft:overworld run fill 6791 114 9177 6791 114 9177 air replace light
+execute in minecraft:overworld run fill 6794 115 9177 6794 115 9177 air replace light
+execute in minecraft:overworld run fill 6796 115 9179 6796 115 9179 air replace light
+execute in minecraft:overworld run fill 6799 115 9179 6799 115 9179 air replace light
+execute in minecraft:overworld run fill 6802 116 9180 6802 116 9180 air replace light
+execute in minecraft:overworld run fill 6804 116 9178 6804 116 9178 air replace light
+execute in minecraft:overworld run fill 6808 116 9178 6808 116 9178 air replace light
+execute in minecraft:overworld run fill 6811 116 9178 6811 116 9178 air replace light
+execute in minecraft:overworld run fill 6816 116 9178 6816 116 9178 air replace light
+execute in minecraft:overworld run fill 6819 120 9178 6819 120 9178 air replace light
+execute in minecraft:overworld run fill 6822 119 9178 6822 119 9178 air replace light
+execute in minecraft:overworld run fill 6824 119 9180 6824 119 9180 air replace light
+execute in minecraft:overworld run fill 6827 122 9180 6827 122 9180 air replace light
+execute in minecraft:overworld run fill 6829 121 9178 6829 121 9178 air replace light
+execute in minecraft:overworld run fill 6832 121 9178 6832 121 9178 air replace light
+execute in minecraft:overworld run fill 6835 122 9177 6835 122 9177 air replace light
+execute in minecraft:overworld run fill 6838 127 9177 6838 127 9177 air replace light
+execute in minecraft:overworld run fill 6841 125 9178 6841 125 9178 air replace light
+execute in minecraft:overworld run fill 6844 125 9178 6844 125 9178 air replace light
+execute in minecraft:overworld run fill 6847 125 9178 6847 125 9178 air replace light
+execute in minecraft:overworld run fill 6852 121 9178 6852 121 9178 air replace light
+execute in minecraft:overworld run fill 6856 121 9178 6856 121 9178 air replace light
+execute in minecraft:overworld run fill 6859 121 9179 6859 121 9179 air replace light
+execute in minecraft:overworld run fill 6862 121 9179 6862 121 9179 air replace light
+execute in minecraft:overworld run fill 6865 122 9178 6865 122 9178 air replace light
+execute in minecraft:overworld run fill 6868 122 9178 6868 122 9178 air replace light
+execute in minecraft:overworld run fill 6872 119 9179 6872 119 9179 air replace light
+execute in minecraft:overworld run fill 6876 120 9179 6876 120 9179 air replace light
+execute in minecraft:overworld run fill 6879 120 9177 6879 120 9177 air replace light
+execute in minecraft:overworld run fill 6881 121 9177 6881 121 9177 air replace light
+execute in minecraft:overworld run fill 6884 122 9178 6884 122 9178 air replace light
+execute in minecraft:overworld run fill 6887 122 9178 6887 122 9178 air replace light
+execute in minecraft:overworld run fill 6890 123 9178 6890 123 9178 air replace light
+execute in minecraft:overworld run fill 6897 123 9178 6897 123 9178 air replace light
+execute in minecraft:overworld run fill 6905 123 9178 6905 123 9178 air replace light
+execute in minecraft:overworld run fill 6912 124 9179 6912 124 9179 air replace light
+execute in minecraft:overworld run fill 6920 124 9179 6920 124 9179 air replace light
+execute in minecraft:overworld run fill 6927 124 9177 6927 124 9177 air replace light
+execute in minecraft:overworld run fill 6935 124 9177 6935 124 9177 air replace light
+execute in minecraft:overworld run fill 6940 125 9177 6940 125 9177 air replace light
+execute in minecraft:overworld run fill 6943 125 9178 6943 125 9178 air replace light
+execute in minecraft:overworld run fill 6946 125 9178 6946 125 9178 air replace light
+execute in minecraft:overworld run fill 6950 125 9178 6950 125 9178 air replace light
+execute in minecraft:overworld run fill 6952 125 9178 6952 125 9178 air replace light
+execute in minecraft:overworld run fill 6954 125 9179 6954 125 9179 air replace light
+execute in minecraft:overworld run fill 6956 126 9178 6956 126 9178 air replace light
+execute in minecraft:overworld run fill 6959 126 9178 6959 126 9178 air replace light
+execute in minecraft:overworld run fill 6962 126 9177 6962 126 9177 air replace light
+execute in minecraft:overworld run fill 6965 126 9177 6965 126 9177 air replace light
+execute in minecraft:overworld run fill 6967 127 9178 6967 127 9178 air replace light
+execute in minecraft:overworld run fill 6970 127 9178 6970 127 9178 air replace light
+execute in minecraft:overworld run fill 6973 127 9178 6973 127 9178 air replace light
+execute in minecraft:overworld run fill 6975 128 9178 6975 128 9178 air replace light
+execute in minecraft:overworld run fill 6978 128 9179 6978 128 9179 air replace light
+execute in minecraft:overworld run fill 6980 128 9179 6980 128 9179 air replace light
+execute in minecraft:overworld run fill 6982 128 9178 6982 128 9178 air replace light
+execute in minecraft:overworld run fill 6985 128 9178 6985 128 9178 air replace light
+execute in minecraft:overworld run fill 6988 128 9178 6988 128 9178 air replace light
+execute in minecraft:overworld run fill 6995 128 9178 6995 128 9178 air replace light
+execute in minecraft:overworld run fill 7002 128 9178 7002 128 9178 air replace light
+execute in minecraft:overworld run fill 7007 129 9179 7007 129 9179 air replace light
+execute in minecraft:overworld run fill 7011 129 9179 7011 129 9179 air replace light
+execute in minecraft:overworld run fill 7013 130 9179 7013 130 9179 air replace light
+execute in minecraft:overworld run fill 7015 131 9178 7015 131 9178 air replace light
+execute in minecraft:overworld run fill 7017 132 9178 7017 132 9178 air replace light
+execute in minecraft:overworld run fill 7022 132 9178 7022 132 9178 air replace light
+execute in minecraft:overworld run fill 7029 132 9178 7029 132 9178 air replace light
+execute in minecraft:overworld run fill 7033 132 9179 7033 132 9179 air replace light
+execute in minecraft:overworld run fill 7036 133 9178 7036 133 9178 air replace light
+execute in minecraft:overworld run fill 7038 133 9178 7038 133 9178 air replace light
+execute in minecraft:overworld run fill 7040 133 9178 7040 133 9178 air replace light
+execute in minecraft:overworld run fill 7043 133 9178 7043 133 9178 air replace light
+execute in minecraft:overworld run fill 7048 133 9178 7048 133 9178 air replace light

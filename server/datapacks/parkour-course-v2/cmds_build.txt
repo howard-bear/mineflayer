@@ -1,222 +1,222 @@
-execute in minecraft:overworld run fill 6762 110 9173 6771 110 9183 smooth_quartz
-execute in minecraft:overworld run fill 6762 110 9173 6771 110 9173 quartz_bricks
-execute in minecraft:overworld run fill 6762 110 9183 6771 110 9183 quartz_bricks
-execute in minecraft:overworld run fill 6762 110 9173 6762 110 9183 quartz_bricks
-execute in minecraft:overworld run fill 6762 111 9173 6771 111 9173 white_stained_glass_pane
-execute in minecraft:overworld run fill 6762 111 9183 6771 111 9183 white_stained_glass_pane
-execute in minecraft:overworld run fill 6762 111 9174 6762 111 9182 white_stained_glass_pane
-execute in minecraft:overworld run setblock 6764 110 9175 sea_lantern
-execute in minecraft:overworld run setblock 6764 110 9181 sea_lantern
-execute in minecraft:overworld run setblock 6769 110 9175 sea_lantern
-execute in minecraft:overworld run setblock 6769 110 9181 sea_lantern
-execute in minecraft:overworld run setblock 6765 111 9180 redstone_block
-execute in minecraft:overworld run setblock 6765 112 9180 oak_sign[rotation=12]{front_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b}}
-execute in minecraft:overworld run setblock 6770 111 9176 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"羊羊跑酷\", \"color\": \"gold\", \"bold\": true}","\"共 6 关 · 6 Stages\"","\"掉下去自动回检查点\"","{\"text\": \"加油!\", \"color\": \"green\"}"],has_glowing_text:1b},back_text:{messages:["{\"text\": \"羊羊跑酷\", \"color\": \"gold\", \"bold\": true}","\"共 6 关 · 6 Stages\"","\"掉下去自动回检查点\"","{\"text\": \"加油!\", \"color\": \"green\"}"],has_glowing_text:1b}}
-execute in minecraft:overworld run setblock 6770 111 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"怎么玩\", \"color\": \"aqua\", \"bold\": true}","\"踩绿色台开始计时\"","\"/trigger pk_back 回检查点\"","\"/trigger pk_quit 退出\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"怎么玩\", \"color\": \"aqua\", \"bold\": true}","\"踩绿色台开始计时\"","\"/trigger pk_back 回检查点\"","\"/trigger pk_quit 退出\""],has_glowing_text:1b}}
-execute in minecraft:overworld run fill 6772 110 9177 6774 110 9179 lime_concrete
-execute in minecraft:overworld run setblock 6776 110 9178 light_blue_concrete
-execute in minecraft:overworld run setblock 6778 110 9178 cyan_concrete
-execute in minecraft:overworld run setblock 6781 110 9178 lime_concrete
-execute in minecraft:overworld run setblock 6783 110 9179 yellow_concrete
-execute in minecraft:overworld run setblock 6786 111 9179 orange_concrete
-execute in minecraft:overworld run setblock 6788 111 9178 pink_concrete
-execute in minecraft:overworld run setblock 6791 111 9177 magenta_concrete
-execute in minecraft:overworld run setblock 6794 112 9177 white_concrete
-execute in minecraft:overworld run setblock 6796 112 9179 light_blue_concrete
-execute in minecraft:overworld run setblock 6799 112 9179 cyan_concrete
-execute in minecraft:overworld run setblock 6802 113 9180 lime_concrete
-execute in minecraft:overworld run setblock 6804 113 9178 yellow_concrete
-execute in minecraft:overworld run setblock 6808 113 9178 orange_concrete
-execute in minecraft:overworld run setblock 6811 113 9178 oak_planks
-execute in minecraft:overworld run fill 6811 113 9176 6813 113 9180 oak_planks
-execute in minecraft:overworld run setblock 6812 113 9178 sea_lantern
-execute in minecraft:overworld run fill 6811 114 9176 6811 117 9176 oak_log
-execute in minecraft:overworld run fill 6811 114 9180 6811 117 9180 oak_log
-execute in minecraft:overworld run fill 6811 118 9176 6811 118 9180 oak_log
-execute in minecraft:overworld run setblock 6812 114 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 2 关 · 攀爬\", \"color\": \"gold\", \"bold\": true}","\"Stage 2 · Climb\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 2 关 · 攀爬\", \"color\": \"gold\", \"bold\": true}","\"Stage 2 · Climb\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
-execute in minecraft:overworld run setblock 6816 113 9178 spruce_planks
-execute in minecraft:overworld run fill 6819 113 9178 6819 117 9178 stone_bricks
-execute in minecraft:overworld run fill 6818 114 9178 6818 117 9178 ladder[facing=west]
-execute in minecraft:overworld run setblock 6822 116 9178 spruce_planks
-execute in minecraft:overworld run setblock 6824 116 9180 spruce_planks
-execute in minecraft:overworld run fill 6827 116 9180 6827 119 9180 mossy_stone_bricks
-execute in minecraft:overworld run fill 6826 117 9180 6826 119 9180 ladder[facing=west]
-execute in minecraft:overworld run setblock 6829 118 9178 spruce_planks
-execute in minecraft:overworld run setblock 6832 118 9178 oak_leaves[persistent=true]
-execute in minecraft:overworld run setblock 6835 119 9177 oak_leaves[persistent=true]
-execute in minecraft:overworld run fill 6838 119 9177 6838 124 9177 stone_bricks
-execute in minecraft:overworld run fill 6837 120 9177 6837 124 9177 ladder[facing=west]
-execute in minecraft:overworld run setblock 6841 122 9178 spruce_planks
-execute in minecraft:overworld run setblock 6844 122 9178 spruce_planks
-execute in minecraft:overworld run setblock 6847 122 9178 prismarine_bricks
-execute in minecraft:overworld run fill 6847 122 9176 6849 122 9180 prismarine_bricks
-execute in minecraft:overworld run setblock 6848 122 9178 sea_lantern
-execute in minecraft:overworld run fill 6847 123 9176 6847 126 9176 sea_lantern
-execute in minecraft:overworld run fill 6847 123 9180 6847 126 9180 sea_lantern
-execute in minecraft:overworld run fill 6847 127 9176 6847 127 9180 sea_lantern
-execute in minecraft:overworld run setblock 6848 123 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 3 关 · 史莱姆\", \"color\": \"gold\", \"bold\": true}","\"Stage 3 · Slime\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 3 关 · 史莱姆\", \"color\": \"gold\", \"bold\": true}","\"Stage 3 · Slime\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
-execute in minecraft:overworld run fill 6851 118 9177 6853 118 9179 slime_block
-execute in minecraft:overworld run setblock 6856 118 9178 smooth_stone_slab[type=bottom]
-execute in minecraft:overworld run setblock 6859 118 9179 smooth_stone_slab[type=bottom]
-execute in minecraft:overworld run setblock 6862 118 9179 lime_concrete
-execute in minecraft:overworld run setblock 6865 119 9178 smooth_stone_slab[type=bottom]
-execute in minecraft:overworld run setblock 6868 119 9178 lime_concrete
-execute in minecraft:overworld run fill 6871 116 9178 6873 116 9180 slime_block
-execute in minecraft:overworld run setblock 6876 117 9179 lime_stained_glass
-execute in minecraft:overworld run setblock 6879 117 9177 lime_stained_glass
-execute in minecraft:overworld run setblock 6881 118 9177 lime_stained_glass
-execute in minecraft:overworld run setblock 6884 119 9178 smooth_stone_slab[type=bottom]
-execute in minecraft:overworld run setblock 6887 119 9178 lime_concrete
-execute in minecraft:overworld run setblock 6890 120 9178 snow_block
-execute in minecraft:overworld run fill 6890 120 9176 6892 120 9180 snow_block
-execute in minecraft:overworld run setblock 6891 120 9178 sea_lantern
-execute in minecraft:overworld run fill 6890 121 9176 6890 124 9176 blue_ice
-execute in minecraft:overworld run fill 6890 121 9180 6890 124 9180 blue_ice
-execute in minecraft:overworld run fill 6890 125 9176 6890 125 9180 blue_ice
-execute in minecraft:overworld run setblock 6891 121 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 4 关 · 冰面\", \"color\": \"gold\", \"bold\": true}","\"Stage 4 · Ice\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 4 关 · 冰面\", \"color\": \"gold\", \"bold\": true}","\"Stage 4 · Ice\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
-execute in minecraft:overworld run fill 6895 120 9178 6899 120 9178 packed_ice
-execute in minecraft:overworld run fill 6903 120 9178 6907 120 9178 packed_ice
-execute in minecraft:overworld run fill 6910 121 9179 6914 121 9179 packed_ice
-execute in minecraft:overworld run fill 6918 121 9179 6922 121 9179 packed_ice
-execute in minecraft:overworld run fill 6925 121 9177 6929 121 9177 packed_ice
-execute in minecraft:overworld run fill 6933 121 9177 6937 121 9177 packed_ice
-execute in minecraft:overworld run setblock 6940 122 9177 snow_block
-execute in minecraft:overworld run setblock 6943 122 9178 snow_block
-execute in minecraft:overworld run setblock 6946 122 9178 nether_bricks
-execute in minecraft:overworld run fill 6946 122 9176 6948 122 9180 nether_bricks
-execute in minecraft:overworld run setblock 6947 122 9178 sea_lantern
-execute in minecraft:overworld run fill 6946 123 9176 6946 126 9176 red_nether_bricks
-execute in minecraft:overworld run fill 6946 123 9180 6946 126 9180 red_nether_bricks
-execute in minecraft:overworld run fill 6946 127 9176 6946 127 9180 red_nether_bricks
-execute in minecraft:overworld run setblock 6947 123 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 5 关 · 细柱\", \"color\": \"gold\", \"bold\": true}","\"Stage 5 · Poles\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 5 关 · 细柱\", \"color\": \"gold\", \"bold\": true}","\"Stage 5 · Poles\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
-execute in minecraft:overworld run setblock 6950 122 9178 nether_brick_fence
-execute in minecraft:overworld run setblock 6952 122 9178 nether_brick_fence
-execute in minecraft:overworld run setblock 6954 122 9179 nether_brick_fence
-execute in minecraft:overworld run setblock 6956 123 9178 nether_bricks
-execute in minecraft:overworld run setblock 6959 123 9178 cobblestone_wall
-execute in minecraft:overworld run setblock 6962 123 9177 cobblestone_wall
-execute in minecraft:overworld run setblock 6965 123 9177 cobblestone_wall
-execute in minecraft:overworld run setblock 6967 124 9178 nether_bricks
-execute in minecraft:overworld run setblock 6970 124 9178 nether_brick_wall
-execute in minecraft:overworld run setblock 6973 124 9178 nether_brick_wall
-execute in minecraft:overworld run setblock 6975 125 9178 nether_brick_wall
-execute in minecraft:overworld run setblock 6978 125 9179 nether_bricks
-execute in minecraft:overworld run setblock 6980 125 9179 nether_brick_fence
-execute in minecraft:overworld run setblock 6982 125 9178 nether_brick_fence
-execute in minecraft:overworld run setblock 6985 125 9178 nether_bricks
-execute in minecraft:overworld run setblock 6988 125 9178 purpur_block
-execute in minecraft:overworld run fill 6988 125 9176 6990 125 9180 purpur_block
-execute in minecraft:overworld run setblock 6989 125 9178 sea_lantern
-execute in minecraft:overworld run fill 6988 126 9176 6988 129 9176 purpur_pillar
-execute in minecraft:overworld run fill 6988 126 9180 6988 129 9180 purpur_pillar
-execute in minecraft:overworld run fill 6988 130 9176 6988 130 9180 purpur_pillar
-execute in minecraft:overworld run setblock 6989 126 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 6 关 · 终极挑战\", \"color\": \"gold\", \"bold\": true}","\"Stage 6 · FINAL\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 6 关 · 终极挑战\", \"color\": \"gold\", \"bold\": true}","\"Stage 6 · FINAL\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
-execute in minecraft:overworld run fill 6994 125 9178 6996 125 9178 obsidian
-execute in minecraft:overworld run fill 7001 125 9178 7003 125 9178 obsidian
-execute in minecraft:overworld run fill 7006 126 9179 7008 126 9179 obsidian
-execute in minecraft:overworld run setblock 7011 126 9179 crying_obsidian
-execute in minecraft:overworld run setblock 7013 127 9179 crying_obsidian
-execute in minecraft:overworld run setblock 7015 128 9178 crying_obsidian
-execute in minecraft:overworld run setblock 7017 129 9178 crying_obsidian
-execute in minecraft:overworld run fill 7021 129 9178 7023 129 9178 purple_concrete
-execute in minecraft:overworld run fill 7028 129 9178 7030 129 9178 purple_concrete
-execute in minecraft:overworld run setblock 7033 129 9179 purple_stained_glass
-execute in minecraft:overworld run setblock 7036 130 9178 purple_stained_glass
-execute in minecraft:overworld run setblock 7038 130 9178 crimson_fence
-execute in minecraft:overworld run setblock 7040 130 9178 crimson_fence
-execute in minecraft:overworld run setblock 7043 130 9178 purple_concrete
-execute in minecraft:overworld run fill 7047 130 9178 7047 130 9178 gold_block
-execute in minecraft:overworld run fill 7047 130 9175 7053 130 9181 gold_block
-execute in minecraft:overworld run fill 7049 130 9177 7051 130 9179 emerald_block
-execute in minecraft:overworld run setblock 7050 130 9178 beacon
-execute in minecraft:overworld run fill 7047 131 9175 7047 133 9175 quartz_pillar
-execute in minecraft:overworld run setblock 7047 134 9175 sea_lantern
-execute in minecraft:overworld run fill 7047 131 9181 7047 133 9181 quartz_pillar
-execute in minecraft:overworld run setblock 7047 134 9181 sea_lantern
-execute in minecraft:overworld run fill 7053 131 9175 7053 133 9175 quartz_pillar
-execute in minecraft:overworld run setblock 7053 134 9175 sea_lantern
-execute in minecraft:overworld run fill 7053 131 9181 7053 133 9181 quartz_pillar
-execute in minecraft:overworld run setblock 7053 134 9181 sea_lantern
-execute in minecraft:overworld run setblock 7052 131 9177 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"🏆 通关!\", \"color\": \"gold\", \"bold\": true}","\"YOU WIN! 勝利!\"","\"你太厉害了\"","\"右键红石块回家\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"🏆 通关!\", \"color\": \"gold\", \"bold\": true}","\"YOU WIN! 勝利!\"","\"你太厉害了\"","\"右键红石块回家\""],has_glowing_text:1b}}
-execute in minecraft:overworld run setblock 7052 131 9179 redstone_block
-execute in minecraft:overworld run setblock 7052 132 9179 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b}}
-execute in minecraft:overworld run setblock 6773 113 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6776 113 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6778 113 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6781 113 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6783 113 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6786 114 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6788 114 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6791 114 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6794 115 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6796 115 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6799 115 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6802 116 9180 light[level=15] keep
-execute in minecraft:overworld run setblock 6804 116 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6808 116 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6811 116 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6816 116 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6819 120 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6822 119 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6824 119 9180 light[level=15] keep
-execute in minecraft:overworld run setblock 6827 122 9180 light[level=15] keep
-execute in minecraft:overworld run setblock 6829 121 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6832 121 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6835 122 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6838 127 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6841 125 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6844 125 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6847 125 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6852 121 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6856 121 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6859 121 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6862 121 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6865 122 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6868 122 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6872 119 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6876 120 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6879 120 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6881 121 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6884 122 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6887 122 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6890 123 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6897 123 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6905 123 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6912 124 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6920 124 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6927 124 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6935 124 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6940 125 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6943 125 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6946 125 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6950 125 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6952 125 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6954 125 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6956 126 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6959 126 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6962 126 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6965 126 9177 light[level=15] keep
-execute in minecraft:overworld run setblock 6967 127 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6970 127 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6973 127 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6975 128 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6978 128 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6980 128 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 6982 128 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6985 128 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6988 128 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 6995 128 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7002 128 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7007 129 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 7011 129 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 7013 130 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 7015 131 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7017 132 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7022 132 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7029 132 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7033 132 9179 light[level=15] keep
-execute in minecraft:overworld run setblock 7036 133 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7038 133 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7040 133 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7043 133 9178 light[level=15] keep
-execute in minecraft:overworld run setblock 7048 133 9178 light[level=15] keep
+execute in minecraft:overworld run fill 6762 240 9173 6771 240 9183 smooth_quartz
+execute in minecraft:overworld run fill 6762 240 9173 6771 240 9173 quartz_bricks
+execute in minecraft:overworld run fill 6762 240 9183 6771 240 9183 quartz_bricks
+execute in minecraft:overworld run fill 6762 240 9173 6762 240 9183 quartz_bricks
+execute in minecraft:overworld run fill 6762 241 9173 6771 241 9173 white_stained_glass_pane
+execute in minecraft:overworld run fill 6762 241 9183 6771 241 9183 white_stained_glass_pane
+execute in minecraft:overworld run fill 6762 241 9174 6762 241 9182 white_stained_glass_pane
+execute in minecraft:overworld run setblock 6764 240 9175 sea_lantern
+execute in minecraft:overworld run setblock 6764 240 9181 sea_lantern
+execute in minecraft:overworld run setblock 6769 240 9175 sea_lantern
+execute in minecraft:overworld run setblock 6769 240 9181 sea_lantern
+execute in minecraft:overworld run setblock 6765 241 9180 redstone_block
+execute in minecraft:overworld run setblock 6765 242 9180 oak_sign[rotation=12]{front_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6770 241 9176 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"羊羊跑酷\", \"color\": \"gold\", \"bold\": true}","\"共 6 关 · 6 Stages\"","\"掉下去自动回检查点\"","{\"text\": \"加油!\", \"color\": \"green\"}"],has_glowing_text:1b},back_text:{messages:["{\"text\": \"羊羊跑酷\", \"color\": \"gold\", \"bold\": true}","\"共 6 关 · 6 Stages\"","\"掉下去自动回检查点\"","{\"text\": \"加油!\", \"color\": \"green\"}"],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6770 241 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"怎么玩\", \"color\": \"aqua\", \"bold\": true}","\"踩绿色台开始计时\"","\"/trigger pk_back 回检查点\"","\"/trigger pk_quit 退出\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"怎么玩\", \"color\": \"aqua\", \"bold\": true}","\"踩绿色台开始计时\"","\"/trigger pk_back 回检查点\"","\"/trigger pk_quit 退出\""],has_glowing_text:1b}}
+execute in minecraft:overworld run fill 6772 240 9177 6774 240 9179 lime_concrete
+execute in minecraft:overworld run setblock 6776 240 9178 light_blue_concrete
+execute in minecraft:overworld run setblock 6778 240 9178 cyan_concrete
+execute in minecraft:overworld run setblock 6781 240 9178 lime_concrete
+execute in minecraft:overworld run setblock 6783 240 9179 yellow_concrete
+execute in minecraft:overworld run setblock 6786 241 9179 orange_concrete
+execute in minecraft:overworld run setblock 6788 241 9178 pink_concrete
+execute in minecraft:overworld run setblock 6791 241 9177 magenta_concrete
+execute in minecraft:overworld run setblock 6794 242 9177 white_concrete
+execute in minecraft:overworld run setblock 6796 242 9179 light_blue_concrete
+execute in minecraft:overworld run setblock 6799 242 9179 cyan_concrete
+execute in minecraft:overworld run setblock 6802 243 9180 lime_concrete
+execute in minecraft:overworld run setblock 6804 243 9178 yellow_concrete
+execute in minecraft:overworld run setblock 6808 243 9178 orange_concrete
+execute in minecraft:overworld run setblock 6811 243 9178 oak_planks
+execute in minecraft:overworld run fill 6811 243 9176 6813 243 9180 oak_planks
+execute in minecraft:overworld run setblock 6812 243 9178 sea_lantern
+execute in minecraft:overworld run fill 6811 244 9176 6811 247 9176 oak_log
+execute in minecraft:overworld run fill 6811 244 9180 6811 247 9180 oak_log
+execute in minecraft:overworld run fill 6811 248 9176 6811 248 9180 oak_log
+execute in minecraft:overworld run setblock 6812 244 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 2 关 · 攀爬\", \"color\": \"gold\", \"bold\": true}","\"Stage 2 · Climb\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 2 关 · 攀爬\", \"color\": \"gold\", \"bold\": true}","\"Stage 2 · Climb\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6816 243 9178 spruce_planks
+execute in minecraft:overworld run fill 6819 243 9178 6819 247 9178 stone_bricks
+execute in minecraft:overworld run fill 6818 244 9178 6818 247 9178 ladder[facing=west]
+execute in minecraft:overworld run setblock 6822 246 9178 spruce_planks
+execute in minecraft:overworld run setblock 6824 246 9180 spruce_planks
+execute in minecraft:overworld run fill 6827 246 9180 6827 249 9180 mossy_stone_bricks
+execute in minecraft:overworld run fill 6826 247 9180 6826 249 9180 ladder[facing=west]
+execute in minecraft:overworld run setblock 6829 248 9178 spruce_planks
+execute in minecraft:overworld run setblock 6832 248 9178 oak_leaves[persistent=true]
+execute in minecraft:overworld run setblock 6835 249 9177 oak_leaves[persistent=true]
+execute in minecraft:overworld run fill 6838 249 9177 6838 254 9177 stone_bricks
+execute in minecraft:overworld run fill 6837 250 9177 6837 254 9177 ladder[facing=west]
+execute in minecraft:overworld run setblock 6841 252 9178 spruce_planks
+execute in minecraft:overworld run setblock 6844 252 9178 spruce_planks
+execute in minecraft:overworld run setblock 6847 252 9178 prismarine_bricks
+execute in minecraft:overworld run fill 6847 252 9176 6849 252 9180 prismarine_bricks
+execute in minecraft:overworld run setblock 6848 252 9178 sea_lantern
+execute in minecraft:overworld run fill 6847 253 9176 6847 256 9176 sea_lantern
+execute in minecraft:overworld run fill 6847 253 9180 6847 256 9180 sea_lantern
+execute in minecraft:overworld run fill 6847 257 9176 6847 257 9180 sea_lantern
+execute in minecraft:overworld run setblock 6848 253 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 3 关 · 史莱姆\", \"color\": \"gold\", \"bold\": true}","\"Stage 3 · Slime\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 3 关 · 史莱姆\", \"color\": \"gold\", \"bold\": true}","\"Stage 3 · Slime\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
+execute in minecraft:overworld run fill 6851 248 9177 6853 248 9179 slime_block
+execute in minecraft:overworld run setblock 6856 248 9178 smooth_stone_slab[type=bottom]
+execute in minecraft:overworld run setblock 6859 248 9179 smooth_stone_slab[type=bottom]
+execute in minecraft:overworld run setblock 6862 248 9179 lime_concrete
+execute in minecraft:overworld run setblock 6865 249 9178 smooth_stone_slab[type=bottom]
+execute in minecraft:overworld run setblock 6868 249 9178 lime_concrete
+execute in minecraft:overworld run fill 6871 246 9178 6873 246 9180 slime_block
+execute in minecraft:overworld run setblock 6876 247 9179 lime_stained_glass
+execute in minecraft:overworld run setblock 6879 247 9177 lime_stained_glass
+execute in minecraft:overworld run setblock 6881 248 9177 lime_stained_glass
+execute in minecraft:overworld run setblock 6884 249 9178 smooth_stone_slab[type=bottom]
+execute in minecraft:overworld run setblock 6887 249 9178 lime_concrete
+execute in minecraft:overworld run setblock 6890 250 9178 snow_block
+execute in minecraft:overworld run fill 6890 250 9176 6892 250 9180 snow_block
+execute in minecraft:overworld run setblock 6891 250 9178 sea_lantern
+execute in minecraft:overworld run fill 6890 251 9176 6890 254 9176 blue_ice
+execute in minecraft:overworld run fill 6890 251 9180 6890 254 9180 blue_ice
+execute in minecraft:overworld run fill 6890 255 9176 6890 255 9180 blue_ice
+execute in minecraft:overworld run setblock 6891 251 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 4 关 · 冰面\", \"color\": \"gold\", \"bold\": true}","\"Stage 4 · Ice\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 4 关 · 冰面\", \"color\": \"gold\", \"bold\": true}","\"Stage 4 · Ice\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
+execute in minecraft:overworld run fill 6895 250 9178 6899 250 9178 packed_ice
+execute in minecraft:overworld run fill 6903 250 9178 6907 250 9178 packed_ice
+execute in minecraft:overworld run fill 6910 251 9179 6914 251 9179 packed_ice
+execute in minecraft:overworld run fill 6918 251 9179 6922 251 9179 packed_ice
+execute in minecraft:overworld run fill 6925 251 9177 6929 251 9177 packed_ice
+execute in minecraft:overworld run fill 6933 251 9177 6937 251 9177 packed_ice
+execute in minecraft:overworld run setblock 6940 252 9177 snow_block
+execute in minecraft:overworld run setblock 6943 252 9178 snow_block
+execute in minecraft:overworld run setblock 6946 252 9178 nether_bricks
+execute in minecraft:overworld run fill 6946 252 9176 6948 252 9180 nether_bricks
+execute in minecraft:overworld run setblock 6947 252 9178 sea_lantern
+execute in minecraft:overworld run fill 6946 253 9176 6946 256 9176 red_nether_bricks
+execute in minecraft:overworld run fill 6946 253 9180 6946 256 9180 red_nether_bricks
+execute in minecraft:overworld run fill 6946 257 9176 6946 257 9180 red_nether_bricks
+execute in minecraft:overworld run setblock 6947 253 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 5 关 · 细柱\", \"color\": \"gold\", \"bold\": true}","\"Stage 5 · Poles\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 5 关 · 细柱\", \"color\": \"gold\", \"bold\": true}","\"Stage 5 · Poles\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6950 252 9178 nether_brick_fence
+execute in minecraft:overworld run setblock 6952 252 9178 nether_brick_fence
+execute in minecraft:overworld run setblock 6954 252 9179 nether_brick_fence
+execute in minecraft:overworld run setblock 6956 253 9178 nether_bricks
+execute in minecraft:overworld run setblock 6959 253 9178 cobblestone_wall
+execute in minecraft:overworld run setblock 6962 253 9177 cobblestone_wall
+execute in minecraft:overworld run setblock 6965 253 9177 cobblestone_wall
+execute in minecraft:overworld run setblock 6967 254 9178 nether_bricks
+execute in minecraft:overworld run setblock 6970 254 9178 nether_brick_wall
+execute in minecraft:overworld run setblock 6973 254 9178 nether_brick_wall
+execute in minecraft:overworld run setblock 6975 255 9178 nether_brick_wall
+execute in minecraft:overworld run setblock 6978 255 9179 nether_bricks
+execute in minecraft:overworld run setblock 6980 255 9179 nether_brick_fence
+execute in minecraft:overworld run setblock 6982 255 9178 nether_brick_fence
+execute in minecraft:overworld run setblock 6985 255 9178 nether_bricks
+execute in minecraft:overworld run setblock 6988 255 9178 purpur_block
+execute in minecraft:overworld run fill 6988 255 9176 6990 255 9180 purpur_block
+execute in minecraft:overworld run setblock 6989 255 9178 sea_lantern
+execute in minecraft:overworld run fill 6988 256 9176 6988 259 9176 purpur_pillar
+execute in minecraft:overworld run fill 6988 256 9180 6988 259 9180 purpur_pillar
+execute in minecraft:overworld run fill 6988 260 9176 6988 260 9180 purpur_pillar
+execute in minecraft:overworld run setblock 6989 256 9180 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"第 6 关 · 终极挑战\", \"color\": \"gold\", \"bold\": true}","\"Stage 6 · FINAL\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"第 6 关 · 终极挑战\", \"color\": \"gold\", \"bold\": true}","\"Stage 6 · FINAL\"","{\"text\": \"✔ 检查点\", \"color\": \"green\"}","\"掉下去会回到这里\""],has_glowing_text:1b}}
+execute in minecraft:overworld run fill 6994 255 9178 6996 255 9178 obsidian
+execute in minecraft:overworld run fill 7001 255 9178 7003 255 9178 obsidian
+execute in minecraft:overworld run fill 7006 256 9179 7008 256 9179 obsidian
+execute in minecraft:overworld run setblock 7011 256 9179 crying_obsidian
+execute in minecraft:overworld run setblock 7013 257 9179 crying_obsidian
+execute in minecraft:overworld run setblock 7015 258 9178 crying_obsidian
+execute in minecraft:overworld run setblock 7017 259 9178 crying_obsidian
+execute in minecraft:overworld run fill 7021 259 9178 7023 259 9178 purple_concrete
+execute in minecraft:overworld run fill 7028 259 9178 7030 259 9178 purple_concrete
+execute in minecraft:overworld run setblock 7033 259 9179 purple_stained_glass
+execute in minecraft:overworld run setblock 7036 260 9178 purple_stained_glass
+execute in minecraft:overworld run setblock 7038 260 9178 crimson_fence
+execute in minecraft:overworld run setblock 7040 260 9178 crimson_fence
+execute in minecraft:overworld run setblock 7043 260 9178 purple_concrete
+execute in minecraft:overworld run fill 7047 260 9178 7047 260 9178 gold_block
+execute in minecraft:overworld run fill 7047 260 9175 7053 260 9181 gold_block
+execute in minecraft:overworld run fill 7049 260 9177 7051 260 9179 emerald_block
+execute in minecraft:overworld run setblock 7050 260 9178 beacon
+execute in minecraft:overworld run fill 7047 261 9175 7047 263 9175 quartz_pillar
+execute in minecraft:overworld run setblock 7047 264 9175 sea_lantern
+execute in minecraft:overworld run fill 7047 261 9181 7047 263 9181 quartz_pillar
+execute in minecraft:overworld run setblock 7047 264 9181 sea_lantern
+execute in minecraft:overworld run fill 7053 261 9175 7053 263 9175 quartz_pillar
+execute in minecraft:overworld run setblock 7053 264 9175 sea_lantern
+execute in minecraft:overworld run fill 7053 261 9181 7053 263 9181 quartz_pillar
+execute in minecraft:overworld run setblock 7053 264 9181 sea_lantern
+execute in minecraft:overworld run setblock 7052 261 9177 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"🏆 通关!\", \"color\": \"gold\", \"bold\": true}","\"YOU WIN! 勝利!\"","\"你太厉害了\"","\"右键红石块回家\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"🏆 通关!\", \"color\": \"gold\", \"bold\": true}","\"YOU WIN! 勝利!\"","\"你太厉害了\"","\"右键红石块回家\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 7052 261 9179 redstone_block
+execute in minecraft:overworld run setblock 7052 262 9179 oak_sign[rotation=4]{front_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"回出生点\", \"color\": \"red\", \"bold\": true}","\"右键点我\"","\"Back to spawn\"","\"\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6773 243 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6776 243 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6778 243 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6781 243 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6783 243 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6786 244 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6788 244 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6791 244 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6794 245 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6796 245 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6799 245 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6802 246 9180 light[level=15] keep
+execute in minecraft:overworld run setblock 6804 246 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6808 246 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6811 246 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6816 246 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6819 250 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6822 249 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6824 249 9180 light[level=15] keep
+execute in minecraft:overworld run setblock 6827 252 9180 light[level=15] keep
+execute in minecraft:overworld run setblock 6829 251 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6832 251 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6835 252 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6838 257 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6841 255 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6844 255 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6847 255 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6852 251 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6856 251 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6859 251 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6862 251 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6865 252 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6868 252 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6872 249 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6876 250 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6879 250 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6881 251 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6884 252 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6887 252 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6890 253 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6897 253 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6905 253 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6912 254 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6920 254 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6927 254 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6935 254 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6940 255 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6943 255 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6946 255 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6950 255 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6952 255 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6954 255 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6956 256 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6959 256 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6962 256 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6965 256 9177 light[level=15] keep
+execute in minecraft:overworld run setblock 6967 257 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6970 257 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6973 257 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6975 258 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6978 258 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6980 258 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 6982 258 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6985 258 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6988 258 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 6995 258 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7002 258 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7007 259 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 7011 259 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 7013 260 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 7015 261 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7017 262 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7022 262 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7029 262 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7033 262 9179 light[level=15] keep
+execute in minecraft:overworld run setblock 7036 263 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7038 263 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7040 263 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7043 263 9178 light[level=15] keep
+execute in minecraft:overworld run setblock 7048 263 9178 light[level=15] keep
