@@ -1,0 +1,84 @@
+# [2sheep] 隐藏职业 赏金猎人 20270101 —— 猎人 30 级解锁(由 YangBounty 插件控制);击杀玩家的赏金也由该插件发
+BountyHunter:
+  fullname: BountyHunter
+  shortname: BH
+  FullDescription:
+  - "Hidden job. Huge rewards for dangerous targets."
+  - "隐藏职业:击杀危险目标拿高额赏金"
+  ChatColour: GOLD
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: 10*(joblevel)+(joblevel*joblevel*4)
+  income-progression-equation: baseincome+(baseincome*(joblevel-1)*0.01)-((baseincome+(baseincome*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)-((basepoints+(basepoints*(joblevel-1)*0.01))
+    * ((numjobs-1)*0.05))
+  experience-progression-equation: baseexperience-(baseexperience*((numjobs-1) *0.01))
+  rejoinCooldown: 10
+  Gui:
+    ItemStack: gold_ingot
+  Kill:
+    Zombie:
+      income: 25.0
+      points: 25
+      experience: 8.0
+    Skeleton:
+      income: 25.0
+      points: 25
+      experience: 8.0
+    Spider:
+      income: 25.0
+      points: 25
+      experience: 8.0
+    Creeper:
+      income: 40.0
+      points: 40
+      experience: 10.0
+    Enderman:
+      income: 30.0
+      points: 30
+      experience: 10.0
+    Witch:
+      income: 50.0
+      points: 50
+      experience: 12.0
+    Blaze:
+      income: 50.0
+      points: 50
+      experience: 12.0
+    Ghast:
+      income: 80.0
+      points: 80
+      experience: 15.0
+    Wither_Skeleton:
+      income: 80.0
+      points: 80
+      experience: 15.0
+    Piglin_Brute:
+      income: 120.0
+      points: 120
+      experience: 20.0
+    Ravager:
+      income: 150.0
+      points: 150
+      experience: 25.0
+    Evoker:
+      income: 200.0
+      points: 200
+      experience: 30.0
+    Elder_Guardian:
+      income: 800.0
+      points: 800
+      experience: 80.0
+    Wither:
+      income: 1500.0
+      points: 1500
+      experience: 150.0
+    Warden:
+      income: 2000.0
+      points: 2000
+      experience: 200.0
+    Ender_Dragon:
+      income: 3000.0
+      points: 3000
+      experience: 300.0

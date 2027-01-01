@@ -1,0 +1,79 @@
+menu_title: '&6赏金猎人 &r&7Bounty Hunter &r&8賞金稼ぎ'
+size: 27
+open_requirement:
+  requirements:
+    unlocked:
+      type: has permission
+      permission: yangbounty.unlocked.bountyhunter
+      deny_commands:
+        - '[message] &c这个职业还没解锁 Locked'
+items:
+  head:
+    material: GOLD_INGOT
+    slot: 4
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: '&6赏金猎人 &r&7Bounty Hunter &r&8賞金稼ぎ'
+    lore:
+      - '&7击杀危险目标拿高额赏金 Big bounties'
+      - '&7凋零 1500 · 监守者 2000 · 末影龙 3000'
+      - '&7击败老玩家 1000 Player bounty'
+      - '&8——'
+      - '&7你的等级 Lv &f%jobsr_user_jlevel_BountyHunter%'
+      - '&7经验 Exp &f%jobsr_user_jexp_int_BountyHunter%&7/&f%jobsr_user_jmaxexp_BountyHunter%'
+  info:
+    material: GOLD_INGOT
+    slot: 10
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: '&6收入明细 &r&7Income &r&8収入'
+    lore:
+      - '&7这个职业干哪些活、赚多少钱'
+      - '&7Pay per action 報酬一覧'
+    left_click_commands:
+      - '[player] jobs info BountyHunter'
+      - '[close]'
+  stats:
+    material: WRITABLE_BOOK
+    slot: 12
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: '&b我的统计 &r&7My stats &r&8統計'
+    lore:
+      - '&7查看你所有职业的等级'
+    left_click_commands:
+      - '[player] jobs stats'
+      - '[close]'
+  join:
+    material: EMERALD
+    slot: 14
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: '&a加入 &r&7Join &r&8参加'
+    lore:
+      - '&7加入这个职业开始赚钱'
+    left_click_commands:
+      - '[player] jobs join BountyHunter'
+      - '[message] &a✔ 已加入 Joined 参加!'
+      - '[refresh]'
+  leave:
+    material: BARRIER
+    slot: 16
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: '&c退出 &r&7Leave &r&8やめる'
+    lore:
+      - '&7退出后等级经验会保留'
+      - '&7Your level is kept レベル保持'
+    left_click_commands:
+      - '[player] jobs leave BountyHunter'
+      - '[message] &e已退出 — 等级已保留,随时可回来 / Left, your level is saved'
+      - '[refresh]'
+  back:
+    material: ARROW
+    slot: 22
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: '&c&l← 返回 &r&7Back &r&8戻る'
+    left_click_commands:
+      - '[openguimenu] jobs_hidden'
