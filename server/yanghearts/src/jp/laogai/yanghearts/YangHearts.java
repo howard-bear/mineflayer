@@ -76,8 +76,6 @@ public class YangHearts extends JavaPlugin implements Listener {
     /** 轨道炮保护:uuid -> 保护到什么时候 */
     private final Map<UUID, Long> shield = new HashMap<>();
     private final Map<UUID, Long> railCooldown = new HashMap<>();
-    /** 正在结算的轨道炮射击:被打的玩家 */
-    private UUID railVictim;
 
     /** 复活信标的名单界面 */
     private static class ReviveHolder implements InventoryHolder {
@@ -131,7 +129,7 @@ public class YangHearts extends JavaPlugin implements Listener {
 
     private ItemStack railItem(int n) {
         return tagged(Material.BLAZE_ROD, kRail, "§b§l轨道炮",
-                List.of("§7右键发射一道光束", "§7打中玩家不会致死,对方 10 秒无敌"), n);
+                List.of("§7右键:对准的地方天降一片 TNT 雨", "§7每颗威力是普通 TNT 的一半,范围很大", "§7只能用一次", "§7炸到玩家不会致死,对方 10 秒无敌"), n);
     }
 
     private boolean is(ItemStack it, NamespacedKey k) {
@@ -339,7 +337,7 @@ public class YangHearts extends JavaPlugin implements Listener {
             p.sendMessage(P + "§a多了一颗心!现在 " + hearts(u) + " 颗。");
         } else if (is(it, kRail)) {
             e.setCancelled(true);
-            fire(p);
+            fire(p, it);
         }
     }
 
@@ -446,42 +444,63 @@ public class YangHearts extends JavaPlugin implements Listener {
 
     // ------------------------------------------------------------ 轨道炮
 
-    private void fire(Player p) {
+    private void fire(Player p, ItemStack it) {
         long now = System.currentTimeMillis();
-        long cd = getConfig().getLong("railgun.cooldown-seconds", 8) * 1000L;
+        long cd = getConfig().getLong("railgun.cooldown-seconds", 3) * 1000L;
         Long last = railCooldown.get(p.getUniqueId());
-        if (last != null && now - last < cd) {
-            p.sendActionBar("§7轨道炮充能中… " + (int) Math.ceil((cd - (now - last)) / 1000.0) + " 秒");
-            return;
-        }
-        railCooldown.put(p.getUniqueId(), now);
-        p.setCooldown(Material.BLAZE_ROD, (int) (cd / 50));
+        if (last != null && now - last < cd) return;
         double range = getConfig().getDouble("railgun.range", 48);
         Location eye = p.getEyeLocation();
         Vector dir = eye.getDirection();
         RayTraceResult r = p.getWorld().rayTrace(eye, dir, range, FluidCollisionMode.NEVER, true, 0.4,
                 en -> en instanceof LivingEntity && !en.equals(p) && !en.isDead());
-        double dist = range;
-        LivingEntity target = null;
-        if (r != null) {
-            dist = r.getHitPosition().distance(eye.toVector());
-            if (r.getHitEntity() instanceof LivingEntity le) target = le;
+        if (r == null) {
+            p.sendActionBar("§7太远了,要对准 " + (int) range + " 格以内的地面或目标");
+            return;
         }
-        Particle.DustOptions dust = new Particle.DustOptions(Color.fromRGB(80, 220, 255), 1.2f);
-        for (double d = 1; d < dist; d += 0.5) {
-            Location at = eye.clone().add(dir.clone().multiply(d));
-            p.getWorld().spawnParticle(Particle.DUST, at, 1, 0, 0, 0, 0, dust, true);
+        railCooldown.put(p.getUniqueId(), now);
+        it.setAmount(it.getAmount() - 1);          // 一次性
+        Location target = r.getHitPosition().toLocation(p.getWorld());
+        strike(p, target);
+        p.sendMessage(P + "§b轨道炮已发射,TNT 雨正在落下,快离远点!这把已经用掉了。");
+        getLogger().info(p.getName() + " 用了轨道炮 @ " + target.getWorld().getName() + " "
+                + target.getBlockX() + " " + target.getBlockY() + " " + target.getBlockZ());
+    }
+
+    /** 在 target 周围降下一片 TNT;p 可以为空(管理员从后台下令) */
+    private void strike(Player p, Location target) {
+        int count = getConfig().getInt("railgun.count", 30);
+        double radius = getConfig().getDouble("railgun.radius", 12);
+        int height = getConfig().getInt("railgun.drop-height", 20);
+        int spread = Math.max(1, getConfig().getInt("railgun.spread-ticks", 40));
+        int fuse = getConfig().getInt("railgun.fuse-ticks", 50);
+        float power = (float) getConfig().getDouble("railgun.power", 2.0);
+        org.bukkit.World w = target.getWorld();
+        w.playSound(target, Sound.ENTITY_LIGHTNING_BOLT_THUNDER, 3f, 0.7f);
+        Particle.DustOptions dust = new Particle.DustOptions(Color.fromRGB(255, 80, 60), 1.6f);
+        for (int a = 0; a < 48; a++) {       // 地上画一圈,告诉大家打击范围
+            double ang = Math.PI * 2 * a / 48;
+            w.spawnParticle(Particle.DUST, target.clone().add(Math.cos(ang) * radius, 1.2, Math.sin(ang) * radius), 2, 0, 0.3, 0, 0, dust, true);
         }
-        p.getWorld().playSound(eye, Sound.ENTITY_WARDEN_SONIC_BOOM, 0.7f, 1.6f);
-        if (target == null) return;
-        Location hit = target.getLocation().add(0, 1, 0);
-        p.getWorld().spawnParticle(Particle.ELECTRIC_SPARK, hit, 40, 0.4, 0.6, 0.4, 0.2);
-        if (target instanceof Player v) {
-            railVictim = v.getUniqueId();
-            try { v.damage(getConfig().getDouble("railgun.damage-players", 8), p); }
-            finally { railVictim = null; }
-        } else {
-            target.damage(getConfig().getDouble("railgun.damage-mobs", 30), p);
+        java.util.Random rnd = new java.util.Random();
+        for (int i = 0; i < count; i++) {
+            // 第一颗正中目标,其余在圆内均匀散开
+            double rr = i == 0 ? 0 : radius * Math.sqrt(rnd.nextDouble());
+            double ang = rnd.nextDouble() * Math.PI * 2;
+            double x = target.getX() + Math.cos(ang) * rr, z = target.getZ() + Math.sin(ang) * rr;
+            long delay = i == 0 ? 0 : 1 + rnd.nextInt(spread);
+            Bukkit.getScheduler().runTaskLater(this, () -> {
+                int top = w.getHighestBlockYAt((int) Math.floor(x), (int) Math.floor(z));
+                double y = Math.min(w.getMaxHeight() - 2, Math.max(top + 1, target.getY() + 1) + height);
+                w.spawn(new Location(w, x, y, z), org.bukkit.entity.TNTPrimed.class, t -> {
+                    t.setFuseTicks(fuse);
+                    t.setYield(power);
+                    t.setIsIncendiary(false);
+                    if (p != null) t.setSource(p);
+                    t.setVelocity(new Vector(0, -0.4, 0));
+                    t.getPersistentDataContainer().set(kRail, PersistentDataType.BYTE, (byte) 1);
+                });
+            }, delay);
         }
     }
 
@@ -495,10 +514,11 @@ public class YangHearts extends JavaPlugin implements Listener {
         e.setCancelled(true);
     }
 
-    /** 轨道炮打中玩家:不会致死(触发不死图腾效果),并开始保护期 */
+    /** 轨道炮的 TNT 炸到玩家:不会致死(触发不死图腾效果),并开始保护期 */
     @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
     public void onRailHit(EntityDamageByEntityEvent e) {
-        if (!(e.getEntity() instanceof Player v) || !v.getUniqueId().equals(railVictim)) return;
+        if (!(e.getEntity() instanceof Player v)) return;
+        if (!e.getDamager().getPersistentDataContainer().has(kRail, PersistentDataType.BYTE)) return;
         long ms = getConfig().getLong("railgun.protect-seconds", 10) * 1000L;
         shield.put(v.getUniqueId(), System.currentTimeMillis() + ms);
         if (e.getFinalDamage() >= v.getHealth()) {
@@ -508,9 +528,9 @@ public class YangHearts extends JavaPlugin implements Listener {
             v.addPotionEffect(new PotionEffect(PotionEffectType.REGENERATION, 900, 1));
             v.addPotionEffect(new PotionEffect(PotionEffectType.ABSORPTION, 100, 1));
             v.addPotionEffect(new PotionEffect(PotionEffectType.FIRE_RESISTANCE, 800, 0));
-            v.sendMessage(P + "§6轨道炮本来会打倒你,不死图腾的力量救了你。" + (ms / 1000) + " 秒内不受任何伤害。");
+            v.sendMessage(P + "§6轨道炮本来会炸倒你,不死图腾的力量救了你。" + (ms / 1000) + " 秒内不受任何伤害。");
         } else {
-            v.sendMessage(P + "§6你被轨道炮打中了," + (ms / 1000) + " 秒内不受任何伤害。");
+            v.sendMessage(P + "§6你被轨道炮炸到了," + (ms / 1000) + " 秒内不受任何伤害。");
         }
     }
 
@@ -594,6 +614,13 @@ public class YangHearts extends JavaPlugin implements Listener {
                 if (v == null || k == null) { s.sendMessage(P + "两个人都要在线"); return true; }
                 boolean fight = a.length < 4 || !a[3].equalsIgnoreCase("ambush");
                 s.sendMessage(P + "模拟结果:" + settle(v, k, fight));
+            }
+            case "strike" -> {
+                if (a.length < 2) return false;
+                Player t = Bukkit.getPlayerExact(a[1]);
+                if (t == null) { s.sendMessage(P + a[1] + " 不在线"); return true; }
+                strike(s instanceof Player sp ? sp : null, t.getLocation());
+                s.sendMessage(P + "已在 " + t.getName() + " 的位置降下 TNT 雨。");
             }
             case "reload" -> {
                 reloadConfig();

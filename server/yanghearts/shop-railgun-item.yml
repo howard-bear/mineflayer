@@ -5,19 +5,20 @@
     hide_enchantments: true
     display_name: '&b&l轨道炮 &r&7Railgun &r&8レールガン'
     lore:
-      - '&a买 Buy 購入: &f$30000'
-      - '&7右键发射光束,射程 48 格,8 秒充能'
-      - '&7打怪威力很大;打中玩家不会致死,'
-      - '&7对方 10 秒内不受任何伤害'
-      - '&8Right-click to fire a beam'
+      - '&a买 Buy 購入: &f$300000'
+      - '&7右键:对准的地方天降一片 TNT 雨'
+      - '&7范围很大,每颗威力是普通 TNT 的一半'
+      - '&c只能用一次 &7· 领地里的建筑炸不坏'
+      - '&7炸到玩家不会致死,对方 10 秒无敌'
+      - '&8One use. Rains TNT on where you aim.'
     left_click_requirement:
       requirements:
         m:
           type: has money
-          amount: 30000
+          amount: 300000
       deny_commands:
         - '[message] &c金币不够 Not enough お金不足!'
     left_click_commands:
-      - '[takemoney] 30000'
+      - '[takemoney] 300000'
       - '[console] heart give %player_name% railgun 1'
-      - '[message] &a✔ 已买 -$30000'
+      - '[message] &a✔ 已买 -$300000'

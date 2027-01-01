@@ -1,5 +1,5 @@
 name: YangHearts
-version: 1.0.0
+version: 1.1.0
 main: jp.laogai.yanghearts.YangHearts
 api-version: '1.21'
 author: 2sheep
@@ -7,7 +7,7 @@ description: 羊羊服:心机制(对战被击败少一颗心)、复活信标、�
 commands:
   heart:
     description: 看自己有几颗心 / 取出一颗心 / 管理员管理
-    usage: /heart | /heart withdraw [数量] | (管理员) list | set <名字> <数量> | add <名字> <数量> | revive <名字> | give <名字> heart|beacon|railgun [数量] | simulate <被击败者> <击败者> | reload
+    usage: /heart | /heart withdraw [数量] | (管理员) list | set <名字> <数量> | add <名字> <数量> | revive <名字> | give <名字> heart|beacon|railgun [数量] | simulate <被击败者> <击败者> | strike <名字> | reload
     aliases: [xin]
 permissions:
   yanghearts.admin:
