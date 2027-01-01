@@ -1,0 +1,404 @@
+execute in minecraft:overworld run fill 6665 241 9249 6665 245 9257 air
+execute in minecraft:overworld run fill 6710 241 9303 6710 245 9311 air
+execute in minecraft:overworld run fill 6732 267 9257 6751 267 9257 blue_ice
+execute in minecraft:overworld run fill 6712 268 9257 6731 268 9257 blue_ice
+execute in minecraft:overworld run fill 6692 269 9257 6711 269 9257 blue_ice
+execute in minecraft:overworld run fill 6660 270 9257 6691 270 9257 blue_ice
+execute in minecraft:overworld run fill 6732 267 9258 6754 267 9258 blue_ice
+execute in minecraft:overworld run fill 6712 268 9258 6731 268 9258 blue_ice
+execute in minecraft:overworld run fill 6692 269 9258 6711 269 9258 blue_ice
+execute in minecraft:overworld run fill 6660 270 9258 6691 270 9258 blue_ice
+execute in minecraft:overworld run fill 6732 267 9259 6756 267 9259 blue_ice
+execute in minecraft:overworld run fill 6712 268 9259 6731 268 9259 blue_ice
+execute in minecraft:overworld run fill 6692 269 9259 6711 269 9259 blue_ice
+execute in minecraft:overworld run fill 6660 270 9259 6691 270 9259 blue_ice
+execute in minecraft:overworld run fill 6732 267 9260 6757 267 9260 blue_ice
+execute in minecraft:overworld run fill 6712 268 9260 6731 268 9260 blue_ice
+execute in minecraft:overworld run fill 6692 269 9260 6711 269 9260 blue_ice
+execute in minecraft:overworld run fill 6660 270 9260 6691 270 9260 blue_ice
+execute in minecraft:overworld run fill 6732 267 9261 6758 267 9261 blue_ice
+execute in minecraft:overworld run fill 6712 268 9261 6731 268 9261 blue_ice
+execute in minecraft:overworld run fill 6692 269 9261 6711 269 9261 blue_ice
+execute in minecraft:overworld run fill 6660 270 9261 6691 270 9261 blue_ice
+execute in minecraft:overworld run fill 6732 267 9262 6759 267 9262 blue_ice
+execute in minecraft:overworld run fill 6712 268 9262 6731 268 9262 blue_ice
+execute in minecraft:overworld run fill 6692 269 9262 6711 269 9262 blue_ice
+execute in minecraft:overworld run fill 6660 270 9262 6691 270 9262 blue_ice
+execute in minecraft:overworld run fill 6732 267 9263 6760 267 9263 blue_ice
+execute in minecraft:overworld run fill 6712 268 9263 6731 268 9263 blue_ice
+execute in minecraft:overworld run fill 6692 269 9263 6711 269 9263 blue_ice
+execute in minecraft:overworld run fill 6660 270 9263 6691 270 9263 blue_ice
+execute in minecraft:overworld run fill 6751 267 9264 6760 267 9264 blue_ice
+execute in minecraft:overworld run fill 6753 267 9265 6761 267 9265 blue_ice
+execute in minecraft:overworld run fill 6754 267 9266 6761 267 9266 blue_ice
+execute in minecraft:overworld run fill 6755 267 9267 6761 267 9267 blue_ice
+execute in minecraft:overworld run fill 6755 267 9268 6762 267 9268 blue_ice
+execute in minecraft:overworld run fill 6756 267 9269 6762 267 9269 blue_ice
+execute in minecraft:overworld run fill 6756 267 9270 6762 267 9270 blue_ice
+execute in minecraft:overworld run fill 6756 267 9271 6762 267 9271 blue_ice
+execute in minecraft:overworld run fill 6756 267 9272 6762 267 9272 blue_ice
+execute in minecraft:overworld run fill 6756 267 9273 6762 267 9273 blue_ice
+execute in minecraft:overworld run fill 6755 267 9274 6762 267 9274 blue_ice
+execute in minecraft:overworld run fill 6755 267 9275 6761 267 9275 blue_ice
+execute in minecraft:overworld run fill 6754 267 9276 6761 267 9276 blue_ice
+execute in minecraft:overworld run fill 6753 267 9277 6761 267 9277 blue_ice
+execute in minecraft:overworld run fill 6751 267 9278 6760 267 9278 blue_ice
+execute in minecraft:overworld run fill 6669 261 9279 6737 261 9279 blue_ice
+execute in minecraft:overworld run fill 6738 267 9279 6760 267 9279 blue_ice
+execute in minecraft:overworld run fill 6666 261 9280 6737 261 9280 blue_ice
+execute in minecraft:overworld run fill 6738 267 9280 6759 267 9280 blue_ice
+execute in minecraft:overworld run fill 6664 261 9281 6737 261 9281 blue_ice
+execute in minecraft:overworld run fill 6738 267 9281 6758 267 9281 blue_ice
+execute in minecraft:overworld run fill 6663 261 9282 6737 261 9282 blue_ice
+execute in minecraft:overworld run fill 6738 267 9282 6757 267 9282 blue_ice
+execute in minecraft:overworld run fill 6662 261 9283 6737 261 9283 blue_ice
+execute in minecraft:overworld run fill 6738 267 9283 6756 267 9283 blue_ice
+execute in minecraft:overworld run fill 6661 261 9284 6737 261 9284 blue_ice
+execute in minecraft:overworld run fill 6738 267 9284 6754 267 9284 blue_ice
+execute in minecraft:overworld run fill 6660 261 9285 6669 261 9285 blue_ice
+execute in minecraft:overworld run fill 6676 261 9285 6737 261 9285 blue_ice
+execute in minecraft:overworld run fill 6738 267 9285 6751 267 9285 blue_ice
+execute in minecraft:overworld run fill 6660 261 9286 6667 261 9286 blue_ice
+execute in minecraft:overworld run fill 6676 261 9286 6690 261 9286 blue_ice
+execute in minecraft:overworld run fill 6659 261 9287 6665 261 9287 blue_ice
+execute in minecraft:overworld run fill 6670 261 9287 6688 261 9287 blue_ice
+execute in minecraft:overworld run fill 6659 261 9288 6665 261 9288 blue_ice
+execute in minecraft:overworld run fill 6668 261 9288 6686 261 9288 blue_ice
+execute in minecraft:overworld run fill 6659 261 9289 6664 261 9289 blue_ice
+execute in minecraft:overworld run fill 6667 261 9289 6684 261 9289 blue_ice
+execute in minecraft:overworld run fill 6658 261 9290 6664 261 9290 blue_ice
+execute in minecraft:overworld run fill 6667 261 9290 6682 261 9290 blue_ice
+execute in minecraft:overworld run fill 6658 261 9291 6663 261 9291 blue_ice
+execute in minecraft:overworld run fill 6666 261 9291 6670 261 9291 blue_ice
+execute in minecraft:overworld run fill 6658 261 9292 6663 261 9292 blue_ice
+execute in minecraft:overworld run fill 6668 261 9292 6669 261 9292 blue_ice
+execute in minecraft:overworld run fill 6666 261 9292 6667 261 9292 snow_block
+execute in minecraft:overworld run fill 6658 261 9293 6663 261 9293 blue_ice
+execute in minecraft:overworld run fill 6668 261 9293 6669 261 9293 blue_ice
+execute in minecraft:overworld run fill 6666 261 9293 6667 261 9293 snow_block
+execute in minecraft:overworld run fill 6658 261 9294 6663 261 9294 blue_ice
+execute in minecraft:overworld run fill 6668 261 9294 6669 261 9294 blue_ice
+execute in minecraft:overworld run fill 6666 261 9294 6667 261 9294 snow_block
+execute in minecraft:overworld run fill 6658 261 9295 6663 261 9295 blue_ice
+execute in minecraft:overworld run fill 6666 261 9295 6670 261 9295 blue_ice
+execute in minecraft:overworld run fill 6658 261 9296 6664 261 9296 blue_ice
+execute in minecraft:overworld run fill 6667 261 9296 6682 261 9296 blue_ice
+execute in minecraft:overworld run fill 6659 261 9297 6664 261 9297 blue_ice
+execute in minecraft:overworld run fill 6667 261 9297 6684 261 9297 blue_ice
+execute in minecraft:overworld run fill 6659 261 9298 6665 261 9298 blue_ice
+execute in minecraft:overworld run fill 6668 261 9298 6686 261 9298 blue_ice
+execute in minecraft:overworld run fill 6659 261 9299 6665 261 9299 blue_ice
+execute in minecraft:overworld run fill 6670 261 9299 6688 261 9299 blue_ice
+execute in minecraft:overworld run fill 6660 261 9300 6667 261 9300 blue_ice
+execute in minecraft:overworld run fill 6676 261 9300 6690 261 9300 blue_ice
+execute in minecraft:overworld run fill 6726 260 9301 6764 260 9301 blue_ice
+execute in minecraft:overworld run fill 6660 261 9301 6669 261 9301 blue_ice
+execute in minecraft:overworld run fill 6676 261 9301 6697 261 9301 blue_ice
+execute in minecraft:overworld run fill 6700 261 9301 6713 261 9301 blue_ice
+execute in minecraft:overworld run fill 6716 261 9301 6725 261 9301 blue_ice
+execute in minecraft:overworld run fill 6698 261 9301 6699 261 9301 snow_block
+execute in minecraft:overworld run fill 6714 261 9301 6715 261 9301 snow_block
+execute in minecraft:overworld run fill 6726 260 9302 6764 260 9302 blue_ice
+execute in minecraft:overworld run fill 6661 261 9302 6697 261 9302 blue_ice
+execute in minecraft:overworld run fill 6700 261 9302 6713 261 9302 blue_ice
+execute in minecraft:overworld run fill 6716 261 9302 6725 261 9302 blue_ice
+execute in minecraft:overworld run fill 6698 261 9302 6699 261 9302 snow_block
+execute in minecraft:overworld run fill 6714 261 9302 6715 261 9302 snow_block
+execute in minecraft:overworld run fill 6726 260 9303 6764 260 9303 blue_ice
+execute in minecraft:overworld run fill 6662 261 9303 6697 261 9303 blue_ice
+execute in minecraft:overworld run fill 6700 261 9303 6713 261 9303 blue_ice
+execute in minecraft:overworld run fill 6716 261 9303 6725 261 9303 blue_ice
+execute in minecraft:overworld run fill 6698 261 9303 6699 261 9303 snow_block
+execute in minecraft:overworld run fill 6714 261 9303 6715 261 9303 snow_block
+execute in minecraft:overworld run fill 6726 260 9304 6764 260 9304 blue_ice
+execute in minecraft:overworld run fill 6663 261 9304 6697 261 9304 blue_ice
+execute in minecraft:overworld run fill 6700 261 9304 6705 261 9304 blue_ice
+execute in minecraft:overworld run fill 6708 261 9304 6713 261 9304 blue_ice
+execute in minecraft:overworld run fill 6716 261 9304 6725 261 9304 blue_ice
+execute in minecraft:overworld run fill 6698 261 9304 6699 261 9304 snow_block
+execute in minecraft:overworld run fill 6706 261 9304 6707 261 9304 snow_block
+execute in minecraft:overworld run fill 6714 261 9304 6715 261 9304 snow_block
+execute in minecraft:overworld run fill 6726 260 9305 6764 260 9305 blue_ice
+execute in minecraft:overworld run fill 6664 261 9305 6705 261 9305 blue_ice
+execute in minecraft:overworld run fill 6708 261 9305 6725 261 9305 blue_ice
+execute in minecraft:overworld run fill 6706 261 9305 6707 261 9305 snow_block
+execute in minecraft:overworld run fill 6726 260 9306 6764 260 9306 blue_ice
+execute in minecraft:overworld run fill 6666 261 9306 6705 261 9306 blue_ice
+execute in minecraft:overworld run fill 6708 261 9306 6725 261 9306 blue_ice
+execute in minecraft:overworld run fill 6706 261 9306 6707 261 9306 snow_block
+execute in minecraft:overworld run fill 6726 260 9307 6764 260 9307 blue_ice
+execute in minecraft:overworld run fill 6669 261 9307 6705 261 9307 blue_ice
+execute in minecraft:overworld run fill 6708 261 9307 6725 261 9307 blue_ice
+execute in minecraft:overworld run fill 6706 261 9307 6707 261 9307 snow_block
+execute in minecraft:overworld run fill 6734 268 9256 6752 270 9256 packed_ice
+execute in minecraft:overworld run fill 6731 268 9256 6733 271 9256 packed_ice
+execute in minecraft:overworld run fill 6714 269 9256 6730 271 9256 packed_ice
+execute in minecraft:overworld run fill 6711 269 9256 6713 272 9256 packed_ice
+execute in minecraft:overworld run fill 6694 270 9256 6710 272 9256 packed_ice
+execute in minecraft:overworld run fill 6691 270 9256 6693 273 9256 packed_ice
+execute in minecraft:overworld run fill 6659 271 9256 6690 273 9256 packed_ice
+execute in minecraft:overworld run fill 6752 268 9257 6755 270 9257 packed_ice
+execute in minecraft:overworld run fill 6659 271 9257 6659 273 9257 packed_ice
+execute in minecraft:overworld run fill 6755 268 9258 6757 270 9258 packed_ice
+execute in minecraft:overworld run fill 6659 271 9258 6659 273 9258 packed_ice
+execute in minecraft:overworld run fill 6757 268 9259 6758 270 9259 packed_ice
+execute in minecraft:overworld run fill 6659 271 9259 6659 273 9259 packed_ice
+execute in minecraft:overworld run fill 6758 268 9260 6759 270 9260 packed_ice
+execute in minecraft:overworld run fill 6659 271 9260 6659 273 9260 packed_ice
+execute in minecraft:overworld run fill 6759 268 9261 6760 270 9261 packed_ice
+execute in minecraft:overworld run fill 6659 271 9261 6659 273 9261 packed_ice
+execute in minecraft:overworld run fill 6760 268 9262 6761 270 9262 packed_ice
+execute in minecraft:overworld run fill 6659 271 9262 6659 273 9262 packed_ice
+execute in minecraft:overworld run fill 6761 268 9263 6761 270 9263 packed_ice
+execute in minecraft:overworld run fill 6659 271 9263 6659 273 9263 packed_ice
+execute in minecraft:overworld run fill 6734 268 9264 6750 270 9264 packed_ice
+execute in minecraft:overworld run fill 6761 268 9264 6762 270 9264 packed_ice
+execute in minecraft:overworld run fill 6731 268 9264 6733 271 9264 packed_ice
+execute in minecraft:overworld run fill 6714 269 9264 6730 271 9264 packed_ice
+execute in minecraft:overworld run fill 6711 269 9264 6713 272 9264 packed_ice
+execute in minecraft:overworld run fill 6694 270 9264 6710 272 9264 packed_ice
+execute in minecraft:overworld run fill 6691 270 9264 6693 273 9264 packed_ice
+execute in minecraft:overworld run fill 6659 271 9264 6690 273 9264 packed_ice
+execute in minecraft:overworld run fill 6750 268 9265 6752 270 9265 packed_ice
+execute in minecraft:overworld run fill 6762 268 9265 6762 270 9265 packed_ice
+execute in minecraft:overworld run fill 6752 268 9266 6753 270 9266 packed_ice
+execute in minecraft:overworld run fill 6762 268 9266 6762 270 9266 packed_ice
+execute in minecraft:overworld run fill 6753 268 9267 6754 270 9267 packed_ice
+execute in minecraft:overworld run fill 6762 268 9267 6763 270 9267 packed_ice
+execute in minecraft:overworld run fill 6754 268 9268 6754 270 9268 packed_ice
+execute in minecraft:overworld run fill 6763 268 9268 6763 270 9268 packed_ice
+execute in minecraft:overworld run fill 6754 268 9269 6755 270 9269 packed_ice
+execute in minecraft:overworld run fill 6763 268 9269 6763 270 9269 packed_ice
+execute in minecraft:overworld run fill 6755 268 9270 6755 270 9270 packed_ice
+execute in minecraft:overworld run fill 6763 268 9270 6763 270 9270 packed_ice
+execute in minecraft:overworld run fill 6755 268 9271 6755 270 9271 packed_ice
+execute in minecraft:overworld run fill 6763 268 9271 6763 270 9271 packed_ice
+execute in minecraft:overworld run fill 6755 268 9272 6755 270 9272 packed_ice
+execute in minecraft:overworld run fill 6763 268 9272 6763 270 9272 packed_ice
+execute in minecraft:overworld run fill 6754 268 9273 6755 270 9273 packed_ice
+execute in minecraft:overworld run fill 6763 268 9273 6763 270 9273 packed_ice
+execute in minecraft:overworld run fill 6754 268 9274 6754 270 9274 packed_ice
+execute in minecraft:overworld run fill 6763 268 9274 6763 270 9274 packed_ice
+execute in minecraft:overworld run fill 6753 268 9275 6754 270 9275 packed_ice
+execute in minecraft:overworld run fill 6762 268 9275 6763 270 9275 packed_ice
+execute in minecraft:overworld run fill 6752 268 9276 6753 270 9276 packed_ice
+execute in minecraft:overworld run fill 6762 268 9276 6762 270 9276 packed_ice
+execute in minecraft:overworld run fill 6750 268 9277 6752 270 9277 packed_ice
+execute in minecraft:overworld run fill 6762 268 9277 6762 270 9277 packed_ice
+execute in minecraft:overworld run fill 6668 262 9278 6703 264 9278 packed_ice
+execute in minecraft:overworld run fill 6704 262 9278 6737 270 9278 packed_ice
+execute in minecraft:overworld run fill 6738 262 9278 6738 270 9278 yellow_concrete
+execute in minecraft:overworld run fill 6743 268 9278 6750 270 9278 packed_ice
+execute in minecraft:overworld run fill 6761 268 9278 6762 270 9278 packed_ice
+execute in minecraft:overworld run fill 6739 268 9278 6742 270 9278 yellow_concrete
+execute in minecraft:overworld run fill 6665 262 9279 6668 264 9279 packed_ice
+execute in minecraft:overworld run fill 6761 268 9279 6761 270 9279 packed_ice
+execute in minecraft:overworld run fill 6663 262 9280 6665 264 9280 packed_ice
+execute in minecraft:overworld run fill 6760 268 9280 6761 270 9280 packed_ice
+execute in minecraft:overworld run fill 6662 262 9281 6663 264 9281 packed_ice
+execute in minecraft:overworld run fill 6759 268 9281 6760 270 9281 packed_ice
+execute in minecraft:overworld run fill 6661 262 9282 6662 264 9282 packed_ice
+execute in minecraft:overworld run fill 6758 268 9282 6759 270 9282 packed_ice
+execute in minecraft:overworld run fill 6660 262 9283 6661 264 9283 packed_ice
+execute in minecraft:overworld run fill 6757 268 9283 6758 270 9283 packed_ice
+execute in minecraft:overworld run fill 6659 262 9284 6660 264 9284 packed_ice
+execute in minecraft:overworld run fill 6755 268 9284 6757 270 9284 packed_ice
+execute in minecraft:overworld run fill 6659 262 9285 6659 264 9285 packed_ice
+execute in minecraft:overworld run fill 6670 262 9285 6675 264 9285 snow_block
+execute in minecraft:overworld run fill 6752 268 9285 6755 270 9285 packed_ice
+execute in minecraft:overworld run fill 6658 262 9286 6659 264 9286 packed_ice
+execute in minecraft:overworld run fill 6691 262 9286 6703 264 9286 packed_ice
+execute in minecraft:overworld run fill 6668 262 9286 6675 264 9286 snow_block
+execute in minecraft:overworld run fill 6704 262 9286 6737 270 9286 packed_ice
+execute in minecraft:overworld run fill 6738 262 9286 6738 270 9286 yellow_concrete
+execute in minecraft:overworld run fill 6743 268 9286 6752 270 9286 packed_ice
+execute in minecraft:overworld run fill 6739 268 9286 6742 270 9286 yellow_concrete
+execute in minecraft:overworld run fill 6658 262 9287 6658 264 9287 packed_ice
+execute in minecraft:overworld run fill 6689 262 9287 6691 264 9287 packed_ice
+execute in minecraft:overworld run fill 6666 262 9287 6669 264 9287 snow_block
+execute in minecraft:overworld run fill 6658 262 9288 6658 264 9288 packed_ice
+execute in minecraft:overworld run fill 6687 262 9288 6689 264 9288 packed_ice
+execute in minecraft:overworld run fill 6666 262 9288 6667 264 9288 snow_block
+execute in minecraft:overworld run fill 6657 262 9289 6658 264 9289 packed_ice
+execute in minecraft:overworld run fill 6685 262 9289 6687 264 9289 packed_ice
+execute in minecraft:overworld run fill 6665 262 9289 6666 264 9289 snow_block
+execute in minecraft:overworld run fill 6657 262 9290 6657 264 9290 packed_ice
+execute in minecraft:overworld run fill 6683 262 9290 6685 264 9290 packed_ice
+execute in minecraft:overworld run fill 6665 262 9290 6666 264 9290 snow_block
+execute in minecraft:overworld run fill 6657 262 9291 6657 264 9291 packed_ice
+execute in minecraft:overworld run fill 6671 262 9291 6683 264 9291 packed_ice
+execute in minecraft:overworld run fill 6664 262 9291 6665 264 9291 snow_block
+execute in minecraft:overworld run fill 6657 262 9292 6657 264 9292 packed_ice
+execute in minecraft:overworld run fill 6670 262 9292 6671 264 9292 packed_ice
+execute in minecraft:overworld run fill 6664 262 9292 6665 264 9292 snow_block
+execute in minecraft:overworld run fill 6657 262 9293 6657 264 9293 packed_ice
+execute in minecraft:overworld run fill 6670 262 9293 6670 264 9293 packed_ice
+execute in minecraft:overworld run fill 6664 262 9293 6665 264 9293 snow_block
+execute in minecraft:overworld run fill 6657 262 9294 6657 264 9294 packed_ice
+execute in minecraft:overworld run fill 6670 262 9294 6671 264 9294 packed_ice
+execute in minecraft:overworld run fill 6664 262 9294 6665 264 9294 snow_block
+execute in minecraft:overworld run fill 6657 262 9295 6657 264 9295 packed_ice
+execute in minecraft:overworld run fill 6671 262 9295 6683 264 9295 packed_ice
+execute in minecraft:overworld run fill 6664 262 9295 6665 264 9295 snow_block
+execute in minecraft:overworld run fill 6657 262 9296 6657 264 9296 packed_ice
+execute in minecraft:overworld run fill 6683 262 9296 6685 264 9296 packed_ice
+execute in minecraft:overworld run fill 6665 262 9296 6666 264 9296 snow_block
+execute in minecraft:overworld run fill 6657 262 9297 6658 264 9297 packed_ice
+execute in minecraft:overworld run fill 6685 262 9297 6687 264 9297 packed_ice
+execute in minecraft:overworld run fill 6665 262 9297 6666 264 9297 snow_block
+execute in minecraft:overworld run fill 6658 262 9298 6658 264 9298 packed_ice
+execute in minecraft:overworld run fill 6687 262 9298 6689 264 9298 packed_ice
+execute in minecraft:overworld run fill 6666 262 9298 6667 264 9298 snow_block
+execute in minecraft:overworld run fill 6658 262 9299 6658 264 9299 packed_ice
+execute in minecraft:overworld run fill 6689 262 9299 6691 264 9299 packed_ice
+execute in minecraft:overworld run fill 6666 262 9299 6669 264 9299 snow_block
+execute in minecraft:overworld run fill 6728 261 9300 6765 263 9300 packed_ice
+execute in minecraft:overworld run fill 6725 261 9300 6727 264 9300 packed_ice
+execute in minecraft:overworld run fill 6658 262 9300 6659 264 9300 packed_ice
+execute in minecraft:overworld run fill 6691 262 9300 6724 264 9300 packed_ice
+execute in minecraft:overworld run fill 6668 262 9300 6675 264 9300 snow_block
+execute in minecraft:overworld run fill 6765 261 9301 6765 263 9301 packed_ice
+execute in minecraft:overworld run fill 6659 262 9301 6659 264 9301 packed_ice
+execute in minecraft:overworld run fill 6670 262 9301 6675 264 9301 snow_block
+execute in minecraft:overworld run fill 6765 261 9302 6765 263 9302 packed_ice
+execute in minecraft:overworld run fill 6659 262 9302 6660 264 9302 packed_ice
+execute in minecraft:overworld run fill 6765 261 9303 6765 263 9303 packed_ice
+execute in minecraft:overworld run fill 6660 262 9303 6661 264 9303 packed_ice
+execute in minecraft:overworld run fill 6765 261 9304 6765 263 9304 packed_ice
+execute in minecraft:overworld run fill 6661 262 9304 6662 264 9304 packed_ice
+execute in minecraft:overworld run fill 6765 261 9305 6765 263 9305 packed_ice
+execute in minecraft:overworld run fill 6662 262 9305 6663 264 9305 packed_ice
+execute in minecraft:overworld run fill 6765 261 9306 6765 263 9306 packed_ice
+execute in minecraft:overworld run fill 6663 262 9306 6665 264 9306 packed_ice
+execute in minecraft:overworld run fill 6765 261 9307 6765 263 9307 packed_ice
+execute in minecraft:overworld run fill 6665 262 9307 6668 264 9307 packed_ice
+execute in minecraft:overworld run fill 6728 261 9308 6765 263 9308 packed_ice
+execute in minecraft:overworld run fill 6725 261 9308 6727 264 9308 packed_ice
+execute in minecraft:overworld run fill 6668 262 9308 6724 264 9308 packed_ice
+execute in minecraft:overworld run fill 6738 261 9279 6738 266 9279 packed_ice
+execute in minecraft:overworld run fill 6738 261 9280 6738 266 9280 packed_ice
+execute in minecraft:overworld run fill 6738 261 9281 6738 266 9281 packed_ice
+execute in minecraft:overworld run fill 6738 261 9282 6738 266 9282 packed_ice
+execute in minecraft:overworld run fill 6738 261 9283 6738 266 9283 packed_ice
+execute in minecraft:overworld run fill 6738 261 9284 6738 266 9284 packed_ice
+execute in minecraft:overworld run fill 6738 261 9285 6738 266 9285 packed_ice
+execute in minecraft:overworld run setblock 6702 262 9307 snow_block
+execute in minecraft:overworld run setblock 6710 262 9301 snow_block
+execute in minecraft:overworld run setblock 6718 262 9307 snow_block
+execute in minecraft:overworld run fill 6732 272 9257 6751 272 9257 light[level=15] replace air
+execute in minecraft:overworld run fill 6712 273 9257 6731 273 9257 light[level=15] replace air
+execute in minecraft:overworld run fill 6692 274 9257 6711 274 9257 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 275 9257 6691 275 9257 light[level=15] replace air
+execute in minecraft:overworld run fill 6732 272 9258 6754 272 9258 light[level=15] replace air
+execute in minecraft:overworld run fill 6712 273 9258 6731 273 9258 light[level=15] replace air
+execute in minecraft:overworld run fill 6692 274 9258 6711 274 9258 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 275 9258 6691 275 9258 light[level=15] replace air
+execute in minecraft:overworld run fill 6732 272 9259 6756 272 9259 light[level=15] replace air
+execute in minecraft:overworld run fill 6712 273 9259 6731 273 9259 light[level=15] replace air
+execute in minecraft:overworld run fill 6692 274 9259 6711 274 9259 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 275 9259 6691 275 9259 light[level=15] replace air
+execute in minecraft:overworld run fill 6732 272 9260 6757 272 9260 light[level=15] replace air
+execute in minecraft:overworld run fill 6712 273 9260 6731 273 9260 light[level=15] replace air
+execute in minecraft:overworld run fill 6692 274 9260 6711 274 9260 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 275 9260 6691 275 9260 light[level=15] replace air
+execute in minecraft:overworld run fill 6732 272 9261 6758 272 9261 light[level=15] replace air
+execute in minecraft:overworld run fill 6712 273 9261 6731 273 9261 light[level=15] replace air
+execute in minecraft:overworld run fill 6692 274 9261 6711 274 9261 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 275 9261 6691 275 9261 light[level=15] replace air
+execute in minecraft:overworld run fill 6732 272 9262 6759 272 9262 light[level=15] replace air
+execute in minecraft:overworld run fill 6712 273 9262 6731 273 9262 light[level=15] replace air
+execute in minecraft:overworld run fill 6692 274 9262 6711 274 9262 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 275 9262 6691 275 9262 light[level=15] replace air
+execute in minecraft:overworld run fill 6732 272 9263 6760 272 9263 light[level=15] replace air
+execute in minecraft:overworld run fill 6712 273 9263 6731 273 9263 light[level=15] replace air
+execute in minecraft:overworld run fill 6692 274 9263 6711 274 9263 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 275 9263 6691 275 9263 light[level=15] replace air
+execute in minecraft:overworld run fill 6751 272 9264 6760 272 9264 light[level=15] replace air
+execute in minecraft:overworld run fill 6753 272 9265 6761 272 9265 light[level=15] replace air
+execute in minecraft:overworld run fill 6754 272 9266 6761 272 9266 light[level=15] replace air
+execute in minecraft:overworld run fill 6755 272 9267 6761 272 9267 light[level=15] replace air
+execute in minecraft:overworld run fill 6755 272 9268 6762 272 9268 light[level=15] replace air
+execute in minecraft:overworld run fill 6756 272 9269 6762 272 9269 light[level=15] replace air
+execute in minecraft:overworld run fill 6756 272 9270 6762 272 9270 light[level=15] replace air
+execute in minecraft:overworld run fill 6756 272 9271 6762 272 9271 light[level=15] replace air
+execute in minecraft:overworld run fill 6756 272 9272 6762 272 9272 light[level=15] replace air
+execute in minecraft:overworld run fill 6756 272 9273 6762 272 9273 light[level=15] replace air
+execute in minecraft:overworld run fill 6755 272 9274 6762 272 9274 light[level=15] replace air
+execute in minecraft:overworld run fill 6755 272 9275 6761 272 9275 light[level=15] replace air
+execute in minecraft:overworld run fill 6754 272 9276 6761 272 9276 light[level=15] replace air
+execute in minecraft:overworld run fill 6753 272 9277 6761 272 9277 light[level=15] replace air
+execute in minecraft:overworld run fill 6751 272 9278 6760 272 9278 light[level=15] replace air
+execute in minecraft:overworld run fill 6669 266 9279 6737 266 9279 light[level=15] replace air
+execute in minecraft:overworld run fill 6738 272 9279 6760 272 9279 light[level=15] replace air
+execute in minecraft:overworld run fill 6666 266 9280 6737 266 9280 light[level=15] replace air
+execute in minecraft:overworld run fill 6738 272 9280 6759 272 9280 light[level=15] replace air
+execute in minecraft:overworld run fill 6664 266 9281 6737 266 9281 light[level=15] replace air
+execute in minecraft:overworld run fill 6738 272 9281 6758 272 9281 light[level=15] replace air
+execute in minecraft:overworld run fill 6663 266 9282 6737 266 9282 light[level=15] replace air
+execute in minecraft:overworld run fill 6738 272 9282 6757 272 9282 light[level=15] replace air
+execute in minecraft:overworld run fill 6662 266 9283 6737 266 9283 light[level=15] replace air
+execute in minecraft:overworld run fill 6738 272 9283 6756 272 9283 light[level=15] replace air
+execute in minecraft:overworld run fill 6661 266 9284 6737 266 9284 light[level=15] replace air
+execute in minecraft:overworld run fill 6738 272 9284 6754 272 9284 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 266 9285 6669 266 9285 light[level=15] replace air
+execute in minecraft:overworld run fill 6676 266 9285 6737 266 9285 light[level=15] replace air
+execute in minecraft:overworld run fill 6738 272 9285 6751 272 9285 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 266 9286 6667 266 9286 light[level=15] replace air
+execute in minecraft:overworld run fill 6676 266 9286 6690 266 9286 light[level=15] replace air
+execute in minecraft:overworld run fill 6659 266 9287 6665 266 9287 light[level=15] replace air
+execute in minecraft:overworld run fill 6670 266 9287 6688 266 9287 light[level=15] replace air
+execute in minecraft:overworld run fill 6659 266 9288 6665 266 9288 light[level=15] replace air
+execute in minecraft:overworld run fill 6668 266 9288 6686 266 9288 light[level=15] replace air
+execute in minecraft:overworld run fill 6659 266 9289 6664 266 9289 light[level=15] replace air
+execute in minecraft:overworld run fill 6667 266 9289 6684 266 9289 light[level=15] replace air
+execute in minecraft:overworld run fill 6658 266 9290 6664 266 9290 light[level=15] replace air
+execute in minecraft:overworld run fill 6667 266 9290 6682 266 9290 light[level=15] replace air
+execute in minecraft:overworld run fill 6658 266 9291 6663 266 9291 light[level=15] replace air
+execute in minecraft:overworld run fill 6666 266 9291 6670 266 9291 light[level=15] replace air
+execute in minecraft:overworld run fill 6658 266 9292 6663 266 9292 light[level=15] replace air
+execute in minecraft:overworld run fill 6666 266 9292 6669 266 9292 light[level=15] replace air
+execute in minecraft:overworld run fill 6658 266 9293 6663 266 9293 light[level=15] replace air
+execute in minecraft:overworld run fill 6666 266 9293 6669 266 9293 light[level=15] replace air
+execute in minecraft:overworld run fill 6658 266 9294 6663 266 9294 light[level=15] replace air
+execute in minecraft:overworld run fill 6666 266 9294 6669 266 9294 light[level=15] replace air
+execute in minecraft:overworld run fill 6658 266 9295 6663 266 9295 light[level=15] replace air
+execute in minecraft:overworld run fill 6666 266 9295 6670 266 9295 light[level=15] replace air
+execute in minecraft:overworld run fill 6658 266 9296 6664 266 9296 light[level=15] replace air
+execute in minecraft:overworld run fill 6667 266 9296 6682 266 9296 light[level=15] replace air
+execute in minecraft:overworld run fill 6659 266 9297 6664 266 9297 light[level=15] replace air
+execute in minecraft:overworld run fill 6667 266 9297 6684 266 9297 light[level=15] replace air
+execute in minecraft:overworld run fill 6659 266 9298 6665 266 9298 light[level=15] replace air
+execute in minecraft:overworld run fill 6668 266 9298 6686 266 9298 light[level=15] replace air
+execute in minecraft:overworld run fill 6659 266 9299 6665 266 9299 light[level=15] replace air
+execute in minecraft:overworld run fill 6670 266 9299 6688 266 9299 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 266 9300 6667 266 9300 light[level=15] replace air
+execute in minecraft:overworld run fill 6676 266 9300 6690 266 9300 light[level=15] replace air
+execute in minecraft:overworld run fill 6726 265 9301 6764 265 9301 light[level=15] replace air
+execute in minecraft:overworld run fill 6660 266 9301 6669 266 9301 light[level=15] replace air
+execute in minecraft:overworld run fill 6676 266 9301 6725 266 9301 light[level=15] replace air
+execute in minecraft:overworld run fill 6726 265 9302 6764 265 9302 light[level=15] replace air
+execute in minecraft:overworld run fill 6661 266 9302 6725 266 9302 light[level=15] replace air
+execute in minecraft:overworld run fill 6726 265 9303 6764 265 9303 light[level=15] replace air
+execute in minecraft:overworld run fill 6662 266 9303 6725 266 9303 light[level=15] replace air
+execute in minecraft:overworld run fill 6726 265 9304 6764 265 9304 light[level=15] replace air
+execute in minecraft:overworld run fill 6663 266 9304 6725 266 9304 light[level=15] replace air
+execute in minecraft:overworld run fill 6726 265 9305 6764 265 9305 light[level=15] replace air
+execute in minecraft:overworld run fill 6664 266 9305 6725 266 9305 light[level=15] replace air
+execute in minecraft:overworld run fill 6726 265 9306 6764 265 9306 light[level=15] replace air
+execute in minecraft:overworld run fill 6666 266 9306 6725 266 9306 light[level=15] replace air
+execute in minecraft:overworld run fill 6726 265 9307 6764 265 9307 light[level=15] replace air
+execute in minecraft:overworld run fill 6669 266 9307 6725 266 9307 light[level=15] replace air
+execute in minecraft:overworld run fill 6668 271 9256 6668 275 9256 red_concrete
+execute in minecraft:overworld run fill 6668 271 9264 6668 275 9264 red_concrete
+execute in minecraft:overworld run fill 6668 275 9257 6668 275 9263 red_concrete
+execute in minecraft:overworld run fill 6749 261 9300 6749 265 9300 black_concrete
+execute in minecraft:overworld run fill 6749 261 9308 6749 265 9308 black_concrete
+execute in minecraft:overworld run setblock 6749 265 9301 black_concrete
+execute in minecraft:overworld run setblock 6749 265 9302 white_concrete
+execute in minecraft:overworld run setblock 6749 265 9303 black_concrete
+execute in minecraft:overworld run setblock 6749 265 9304 white_concrete
+execute in minecraft:overworld run setblock 6749 265 9305 black_concrete
+execute in minecraft:overworld run setblock 6749 265 9306 white_concrete
+execute in minecraft:overworld run setblock 6749 265 9307 black_concrete
+execute in minecraft:overworld run setblock 6658 241 9247 oak_sign[rotation=8]{front_text:{messages:["{\"text\": \"冰船速降\", \"color\": \"aqua\", \"bold\": true}","\"右键木板：领船并上山\"","\"下坡·断崖·分岔·雪堆\"","\"冲过黑白门计时结束\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"冰船速降\", \"color\": \"aqua\", \"bold\": true}","\"右键木板：领船并上山\"","\"下坡·断崖·分岔·雪堆\"","\"冲过黑白门计时结束\""],has_glowing_text:1b}}
+execute in minecraft:overworld run setblock 6652 242 9246 oak_sign[rotation=8]{front_text:{messages:["{\"text\": \"领船 + 去起点\", \"color\": \"gold\", \"bold\": true}","\"右键点我\"","\"Ice Boat Downhill\"","\"\""],has_glowing_text:1b},back_text:{messages:["{\"text\": \"领船 + 去起点\", \"color\": \"gold\", \"bold\": true}","\"右键点我\"","\"Ice Boat Downhill\"","\"\""],has_glowing_text:1b}}
