@@ -1,0 +1,13 @@
+hearts:
+  start: 10            # 新玩家几颗心
+  max: 20              # 最多能有几颗
+  revive: 3            # 复活后几颗
+  # "对战才算,偷袭不算":被击败的人在倒下前这么多秒内打中过对方,才算对战
+  fight-window-seconds: 60
+  ai-names: [XiaoMai, MaiDou, MaiNiang]
+railgun:
+  range: 48
+  cooldown-seconds: 8
+  damage-mobs: 30      # 对怪物的伤害(一颗心 = 2)
+  damage-players: 8    # 对玩家的伤害
+  protect-seconds: 10  # 被轨道炮打中后多少秒不受任何伤害

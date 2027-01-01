@@ -1,0 +1,23 @@
+  RAILGUN:
+    material: BLAZE_ROD
+    slot: 31
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: '&b&l轨道炮 &r&7Railgun &r&8レールガン'
+    lore:
+      - '&a买 Buy 購入: &f$30000'
+      - '&7右键发射光束,射程 48 格,8 秒充能'
+      - '&7打怪威力很大;打中玩家不会致死,'
+      - '&7对方 10 秒内不受任何伤害'
+      - '&8Right-click to fire a beam'
+    left_click_requirement:
+      requirements:
+        m:
+          type: has money
+          amount: 30000
+      deny_commands:
+        - '[message] &c金币不够 Not enough お金不足!'
+    left_click_commands:
+      - '[takemoney] 30000'
+      - '[console] heart give %player_name% railgun 1'
+      - '[message] &a✔ 已买 -$30000'
