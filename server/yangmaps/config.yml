@@ -1,0 +1,8 @@
+# 每个玩家最多同时有几个"待审核"的投稿
+max-pending-per-player: 1
+# 每个玩家最多有几张已通过的地图
+max-approved-per-player: 5
+# 说明文字最长多少字
+max-text-length: 100
+# 投稿时等玩家在聊天框输入说明的秒数
+input-seconds: 90

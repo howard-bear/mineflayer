@@ -1,0 +1,24 @@
+  park:
+    material: FIREWORK_ROCKET
+    slot: 13
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: '&b&l乐园 &r&7Park &r&8パーク'
+    lore:
+      - '&7玩家做的地图,点一下传送到起点'
+      - '&8Player-made maps'
+    left_click_commands:
+      - '[player] maps'
+  mapsubmit:
+    material: WRITABLE_BOOK
+    slot: 21
+    hide_attributes: true
+    hide_enchantments: true
+    display_name: '&e&l做地图 &r&7Submit a map &r&8マップ投稿'
+    lore:
+      - '&7自己做了好玩的地图?站在起点点这里'
+      - '&7交给管理员审核,通过后进乐园'
+      - '&8Stand at your map start, then click'
+    left_click_commands:
+      - '[close]'
+      - '[player] mapsubmit'
