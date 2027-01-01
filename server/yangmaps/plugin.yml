@@ -1,0 +1,23 @@
+name: YangMaps
+version: 1.0.0
+main: jp.laogai.yangmaps.YangMaps
+api-version: '1.21'
+author: 2sheep
+description: 羊羊服:玩家投稿自己做的地图,管理员审核,通过后出现在菜单「乐园」里一键传送
+commands:
+  mapsubmit:
+    description: 投稿自己做的地图(站在起点使用)
+    usage: /mapsubmit [地图名字和玩法说明]
+    aliases: [tougao]
+  maps:
+    description: 打开乐园(玩家地图列表)
+    usage: /maps [编号]
+    aliases: [leyuan]
+  mapreview:
+    description: 审核玩家投稿的地图
+    usage: /mapreview list | tool | tp <编号> | approve <编号> [显示名] | reject <编号> | remove <编号> | rename <编号> <显示名>
+    permission: yangmaps.admin
+permissions:
+  yangmaps.admin:
+    description: 审核玩家投稿的地图
+    default: op

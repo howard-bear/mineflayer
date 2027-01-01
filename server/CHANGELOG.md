@@ -11546,3 +11546,33 @@ systemctl disable --now mc-relay-legacy && ufw delete allow <新口>/udp
 - 测试中误把一个 AI 居民的 Essentials 无敌打开过一次,当场关回。
 
 **回滚**:删掉 `plugins/YangBounty.jar` 和 `plugins/Jobs/jobs/bountyhunter.yml`,把备份里的 `config.yml`、`jobs.yml` 拷回 DeluxeMenus 并删掉两个新菜单文件,重启。只想停掉"击败锁定":把 `plugins/YangBounty/config.yml` 的 `pvp-lock.enabled` 改成 `false` 后 `/pvpban reload`。
+
+---
+
+## 2027-01-01 18:35–18:41 JST 🗺️ 玩家投稿地图 + 菜单「乐园」一键传送(新插件 YangMaps 1.0.0,重启两次)
+
+**为什么**:Owner 要一个玩法——玩家自己做地图,在菜单的"做地图"里交给管理员(带坐标);管理员上线后用一个审核工具点一下,投稿就出现在自己的聊天框里;审核通过后,菜单的"乐园"里点一下就能传送到起点。
+
+**改了什么**
+
+- 新插件 `plugins/YangMaps.jar`(md5 `aa4a0c7755d0298dd3260846b6fe660f`,源码在本仓库 `server/yangmaps/`,在 Mac 上编译,不依赖别的插件)。
+  - **投稿** `/mapsubmit`(别名 `/tougao`):玩家站在地图起点使用,下一句聊天会被插件接走当作"地图名字 + 玩法说明"(别人看不到,输入"取消"放弃,90 秒有效);起点 = 当时站的位置。也可以直接 `/mapsubmit 说明文字`。限制:每人同时只能有 1 个待审核、最多 5 张已通过、说明最长 100 字、必须站在地面上。
+  - **审核** `/mapreview`(默认只有 OP):`list` 列出待审核(投稿人、时间、坐标、说明;游戏里带可点的 [传送去看] [通过] [拒绝]),`tool` 领一个"地图审核器"(望远镜,右键 = `list`),`tp|approve|reject|remove|rename <编号>`,`all` 看全部记录。管理员上线 5 秒后如有待审核会提示;审核结果会告诉投稿人(不在线就等下次上线)。
+  - **乐园** `/maps`(别名 `/leyuan`):54 格界面,已通过的地图各占一格(名字、作者、说明),点击传送到起点;第 49 格回出生点(官方小游戏入口),第 51 格开始投稿。`/maps <编号>` 直接传送。
+  - 数据在 `plugins/YangMaps/data.yml`。
+- 菜单(DeluxeMenus)`gui_menus/main.yml` 末尾加两格:第 13 格"乐园"(执行 `/maps`)、第 21 格"做地图"(执行 `/mapsubmit`)。内容见 `server/yangmaps/main-menu-items.yml`。
+
+**备份**:`/var/backups/minecraft/maps-20270101/main.yml`(改之前的主菜单)。
+
+**重启**:18:35:22 开始,约 43.5 秒;第一次测试投稿没有记录上(原因没有查明,当时没有日志可看),加了"投稿被挡"的日志并放宽"站在地面"的判断后 18:38:22 再次重启,约 41 秒。两次都只有 3 个 AI 居民在线。
+
+**验证**(用 AI 居民当假人)
+
+- 启动日志:插件加载正常,DeluxeMenus 26 个菜单;日志里唯一的 ERROR 是 MCCinema 的统计组件,和这次改动无关;旧版入口、mcguard、总分榜定时器正常;TPS 20。
+- 投稿:`/mapsubmit` 后发的那句聊天没有出现在公屏 ✓,记录 #1 带坐标 ✓;同一人再投被挡 ✓。
+- 审核:`list` 显示投稿人、时间、坐标、说明 ✓;`approve 1 <显示名>` ✓。
+- 传送:另一个 AI 居民 `/maps 1` 后坐标变成投稿的起点 ✓。
+- 测试记录 #1 已 `remove`(状态 removed,不在乐园里显示;编号从 2 继续)。
+- **没验证到**:① 界面的样子和"点格子"——假人不会点界面,只测了命令;② 审核器右键、聊天里可点的按钮;③ 基岩版玩家的输入体验;④ 拒绝后通知投稿人这一条。
+
+**回滚**:删掉 `plugins/YangMaps.jar`,把备份的 `main.yml` 拷回 `plugins/DeluxeMenus/gui_menus/`,重启。
