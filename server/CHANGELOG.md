@@ -11576,3 +11576,34 @@ systemctl disable --now mc-relay-legacy && ufw delete allow <新口>/udp
 - **没验证到**:① 界面的样子和"点格子"——假人不会点界面,只测了命令;② 审核器右键、聊天里可点的按钮;③ 基岩版玩家的输入体验;④ 拒绝后通知投稿人这一条。
 
 **回滚**:删掉 `plugins/YangMaps.jar`,把备份的 `main.yml` 拷回 `plugins/DeluxeMenus/gui_menus/`,重启。
+
+---
+
+## 2027-01-01 19:07–19:09 JST 🎉 部分乐园游戏改成节日限定(yangyang-portal v10 + 日期定时器,未重启)
+
+**为什么**:Owner 要"部分乐园游戏只有节日才有"。分法(Owner 同意):跑酷、冰船、射箭、弹床常开;高空跳水、迷宫、踩踩消失、躲猫猫、烟花改成节日限定。
+
+**改了什么**
+
+- 数据包 `world/datapacks/yangyang-portal.zip`:md5 `42612eb9c2a0cb1ffb20332f0338cfb6` → `9a989752e87062f849ba945f37eaff1e`(源码在 `server/datapacks/yangyang-portal/`)。
+  - 新增 `fest_calc`:算出 `#fest yp.var`(1 = 现在开放)。来源两个:`#festdate`(定时脚本按日期写)和 `#festforce`(服主手动:1 强制开、2 强制关、0 按日期)。
+  - `to_dive`、`to_maze`、`to_floor`、`hs_join_do`、`hs_start_do`、`fw_do` 开头加判断:不在节日就只提示"节日限定",不传送、不报名、不放烟花。
+  - 服主命令:`/function yyportal:fest_on`(强制开)、`fest_off`(强制关)、`fest_auto`(恢复按日期)。
+- 新脚本 `/usr/local/sbin/yy-festival.py` + `yy-festival.service` / `yy-festival.timer`(开机 2 分钟后、之后每 10 分钟;副本在 `server/festival/`):按日本时间判断节日,用 RCON 写 `#festdate`。
+  - 节日表:元旦 12/31–1/3;春节 除夕–初七(表里有 2027–2031 年,**2032 年前要补表**);万圣节 10/30–11/1;圣诞 12/24–12/26。
+- 不受影响:新年倒计时(由主持脚本直接调用 `yygames:newyear/*`,不走入口)。
+
+**备份**:`/var/backups/minecraft/festival-20270101/yangyang-portal.zip`(v9)。
+
+**加载**:19:07:57 `minecraft:reload`,没有重启;当时只有 3 个 AI 居民在线。
+
+**验证**(用 AI 居民当假人,直接执行入口功能)
+
+- 日期脚本在 Mac 上核对了 17 个日期(各节日首尾和前后一天、跨年、表外年份)✓;服务器上首次运行写入"元旦 → 1"✓;定时器 active ✓。
+- 今天是元旦:`to_dive` 传送到跳水台 ✓。
+- `fest_off` 后:跳水、迷宫、踩踩消失、烟花、躲猫猫报名/开始 六个入口全部只提示不动作(坐标没变、烟花没点、没有标签)✓;常开的射箭照常传送 ✓。
+- `fest_auto` 后:迷宫恢复可进 ✓;`#festforce` 0、`#festdate` 1。
+- 两个 AI 居民已送回,身上无残留标签;TPS 20。
+- **没验证到**:真人在出生点点方块的实际体验(只执行了入口功能);节日结束那一刻自动关闭要等 1/4 才能看到。
+
+**回滚**:把备份的 zip 拷回 `world/datapacks/`,`minecraft:reload`;`systemctl disable --now yy-festival.timer` 并删掉那三个文件。

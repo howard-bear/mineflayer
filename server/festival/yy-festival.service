@@ -1,0 +1,7 @@
+[Unit]
+Description=Yangyang festival-only games: set today's festival flag (JST)
+After=minecraft.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/yy-festival.py
