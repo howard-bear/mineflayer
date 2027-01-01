@@ -11729,3 +11729,40 @@ systemctl disable --now mc-relay-legacy && ufw delete allow <新口>/udp
 - **没验证到**:真人拿物品右键发射(瞄准 96 格、物品消耗)、在商店里买、屏幕提示和光柱的实际观感、基岩版的显示、打在领地上的效果(只在上一版验证过"领地内不坏")。
 
 **回滚**:把 `v1.2/` 里的旧 jar、config、shop_tools.yml 拷回并重启;官网拷回备份。
+
+---
+
+## 2027-01-01 游戏内存再降一档:固定 6G → 按需 2G~4G(22:30 JST 重启生效)
+
+**Owner 原话**:「minecraft 占用的内存太多了…精简内存消耗,玩家不超过 6 人,其中 3 个还是机器人」。
+
+**改了什么**(只动一个文件:`/etc/systemd/system/minecraft.service` 的启动参数)
+
+| | 改前 | 改后 |
+|---|---|---|
+| 堆 | `-Xms6G -Xmx6G` | `-Xms2G -Xmx4G` |
+| 预占 | `-XX:+AlwaysPreTouch`(一启动就把 6G 全占住) | 去掉,换成 `-XX:MinHeapFreeRatio=20 -XX:MaxHeapFreeRatio=40`(用多少占多少,空出来的还给系统) |
+
+其余 Aikar 参数、`MemoryHigh`、视距(10/10)都没动。
+
+**为什么敢降**:改前 gc.log 里每次回收后真正在用的只有 **约 1.2G**(只有 3 个机器人在线、3 个世界约 900 区块),
+6G 里大半是空着却被预占的。上限留 4G 是给 6 个人同时在线 + 网页地图渲染留余量。
+
+**实测**(重启后 4 分钟,3 个机器人都自动回来):
+
+| | 改前 | 改后 |
+|---|---|---|
+| Java 进程实占 | 8.1G | **3.6G** |
+| 整机已用 | 10.1G | **5.7G** |
+| TPS | 20 | 20 |
+| 回收后在用 | ~1.2G / 6G | ~1.0G / 2G(堆目前停在 2G,没往上涨) |
+
+**以后怎么判断要不要加回去**:`gc` 命令里 Maximum 是 4096、Allocated 是当前实际拿的。
+如果 Allocated 长期顶在 4096 且 Free 长期 < 500M,或日志出现 `Can't keep up` / gc.log 里出现 `Pause Full`,
+就把 `-Xmx` 调回 6G。
+
+**怎么回滚**:备份在 `/var/backups/minecraft/heap4g-20270101/minecraft.service`(就是 12-15 那版 6G)。
+拷回原位 → `systemctl daemon-reload` → `systemctl restart minecraft`。
+
+**没动、但顺带看到的**:三个机器人各占约 0.4G(共 1.2G)、独立的基岩版转接程序约 0.4G、系统日志存了 3.9G 磁盘。
+启动日志里 MCCinema 有一条统计组件的旧报错,与本次无关。
