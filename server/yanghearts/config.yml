@@ -6,8 +6,12 @@ hearts:
   fight-window-seconds: 60
   ai-names: [XiaoMai, MaiDou, MaiNiang]
 railgun:
-  range: 48
-  cooldown-seconds: 8
-  damage-mobs: 30      # 对怪物的伤害(一颗心 = 2)
-  damage-players: 8    # 对玩家的伤害
-  protect-seconds: 10  # 被轨道炮打中后多少秒不受任何伤害
+  range: 48            # 能瞄多远
+  cooldown-seconds: 3  # 连续使用的最短间隔
+  count: 30            # 一次落下多少颗 TNT
+  radius: 12           # 打击范围半径(格)
+  spread-ticks: 40     # 这些 TNT 在多长时间内陆续落下(20 = 1 秒)
+  drop-height: 20      # TNT 从目标上方多高落下
+  fuse-ticks: 50       # 多久后爆炸(20 = 1 秒)
+  power: 2.0           # 爆炸威力(普通 TNT 是 4)
+  protect-seconds: 10  # 被炸到后多少秒不受任何伤害
