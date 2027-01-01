@@ -1,0 +1,20 @@
+name: YangBounty
+version: 1.0.0
+main: jp.laogai.yangbounty.YangBounty
+api-version: '1.21'
+author: 2sheep
+description: 羊羊服:被玩家击败后锁 24 小时、隐藏职业「赏金猎人」的解锁和玩家赏金
+depend: [Jobs]
+commands:
+  pvpban:
+    description: 看被击败锁定的名单 / 解除 / 隐藏职业解锁
+    usage: /pvpban list | free <名字> | grant <名字> | revoke <名字> | reload
+    aliases: [yangbounty]
+    permission: yangbounty.admin
+permissions:
+  yangbounty.admin:
+    description: 管理被击败锁定和隐藏职业
+    default: op
+  yangbounty.exempt:
+    description: 被玩家击败也不会被锁
+    default: op

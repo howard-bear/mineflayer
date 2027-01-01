@@ -11514,3 +11514,35 @@ systemctl disable --now mc-relay-legacy && ufw delete allow <新口>/udp
 **附注**:之前 yangyang-portal 用"交互实体 + tick 函数"是因为命令方块关着;现在开了,以前的做法不用改,继续有效。
 
 **回滚**:把备份的 `server.properties` 拷回(或把该项改回 `false`),重启。
+
+---
+
+## 2027-01-01 12:00–12:14 JST 🎯 隐藏职业「赏金猎人」+ 被玩家击败锁 24 小时(新插件 YangBounty 1.0.0,重启两次)
+
+**为什么**:Owner 要"吸引人的东西":猎人职业到 30 级解锁隐藏职业赏金猎人,击杀指定目标(怪物、Boss、甚至在线玩家)拿高额奖金;职业目录里加"隐藏职业"一页,没解锁全是基岩,解锁后对应位置变金锭;另外"被玩家击败之后 ban 24 小时,对管理员无效,管理员可以解除"。
+
+**改了什么**
+
+- 新插件 `plugins/YangBounty.jar`(md5 `128be1733d380b512a7325b6e1582753`,源码在本仓库 `server/yangbounty/`,在 Mac 上编译,依赖 Jobs)。
+  - **击败锁定**:玩家被另一个玩家打倒 → 全服播报 → 4 秒后踢出 → 24 小时内登录被拒(提示还剩多久、谁打倒的)。OP 和 AI 居民不受影响;AI 居民打倒人也不算。
+    名单存在插件自己的 `plugins/YangBounty/data.yml`,**故意不写进服务器封禁名单**:GriefPrevention 会自动封掉"和被封者同来源地址的新号",而走中转线路的玩家来源地址相同,用正式封禁会连累别人。
+  - **管理员命令** `/pvpban list`(看名单)、`/pvpban free <名字>`(解除)、`/pvpban grant|revoke <名字>`(手动给/收隐藏职业)、`/pvpban reload`、`/pvpban simulate <被击败者> <击败者>`(测试用)。
+  - **解锁**:每 30 秒检查在线玩家,猎人(Hunter)等级 ≥ 30 就永久解锁并全服播报。没解锁的人 `jobs.join.bountyhunter` 权限为否,`/jobs join` 也会被拦。
+  - **玩家赏金**:赏金猎人打倒玩家得 1000。防刷:目标游戏时间不足 5 小时没有赏金;同一猎人对同一目标 7 天只发一次。
+- 新职业 `plugins/Jobs/jobs/bountyhunter.yml`:僵尸/骷髅/蜘蛛 25、苦力怕 40、末影人 30、女巫/烈焰人 50、恶魂/凋灵骷髅 80、猪灵蛮兵 120、劫掠兽 150、唤魔者 200、远古守卫者 800、凋灵 1500、监守者 2000、末影龙 3000(普通猎人:僵尸 5、凋灵 25)。占 3 个职业名额中的一个。
+- 菜单(DeluxeMenus):`jobs.yml` 第 25 格加"隐藏职业"入口;新增 `jobs_hidden.yml`(27 格基岩,解锁后第 10 格是金锭)、`job_BountyHunter.yml`;`config.yml` 登记这两个菜单。
+
+**备份**:`/var/backups/minecraft/bounty-20270101/`(DeluxeMenus 的 `config.yml`、`jobs.yml`,Jobs 数据库)。
+
+**重启**:12:00:45 → 12:01:38(42.9 秒);加测试命令后 12:10 再次重启,12:10:53 完成(42.5 秒)。两次都只有 3 个 AI 居民在线。
+
+**验证**
+
+- 启动日志:插件加载正常,无新报错;领地 23 块、旧版入口、mcguard、总分榜定时器都正常;TPS 20。
+- 用 AI 居民当假人(临时把两个移出豁免名单,测完已恢复):没解锁时 `/jobs join BountyHunter` 加入失败 ✓;`grant` 后加入成功 ✓;`simulate` 后击败者余额 +1000 ✓、被击败者 4 秒后被踢 ✓、之后两次自动重连都被拒 ✓、`list` 显示"还剩 23 小时 59 分" ✓、`free` 后 45 秒内重新进服 ✓。
+- 测试痕迹已清:收回 1000、退出职业、收回解锁、`data.yml` 清空、豁免名单恢复。
+- **没验证到**:① 真实的"玩家打死玩家"——领地插件不让打 AI 居民(疑似新人/领地保护),所以只测了插件自己的处理流程,没测"真的打死 → 触发"这一步;② 菜单页面的样子没有真人点开看过(只确认加载无报错);③ 打怪拿赏金的金额没有实打。
+- 顺带查到的现状:主世界、下界、末地允许玩家互相伤害,49 个资源世界不允许;领地内和刚出生没拿过东西的玩家受 GriefPrevention 保护。所以"被击败"只会发生在主世界/下界/末地的领地之外。
+- 测试中误把一个 AI 居民的 Essentials 无敌打开过一次,当场关回。
+
+**回滚**:删掉 `plugins/YangBounty.jar` 和 `plugins/Jobs/jobs/bountyhunter.yml`,把备份里的 `config.yml`、`jobs.yml` 拷回 DeluxeMenus 并删掉两个新菜单文件,重启。只想停掉"击败锁定":把 `plugins/YangBounty/config.yml` 的 `pvp-lock.enabled` 改成 `false` 后 `/pvpban reload`。

@@ -1,0 +1,18 @@
+# 羊羊服 · 赏金与击败锁定
+pvp-lock:
+  enabled: true
+  hours: 24
+  # 这些名字是 AI 居民:它们被打倒不锁,它们打倒人也不算
+  ai-names: [XiaoMai, MaiDou, MaiNiang]
+hidden-job:
+  # 猎人职业到这个等级,永久解锁赏金猎人
+  hunter-job: Hunter
+  hunter-level: 30
+  job: BountyHunter
+player-bounty:
+  enabled: true
+  reward: 1000
+  # 目标至少玩过这么多小时才有赏金(防止开小号刷钱)
+  min-target-playtime-hours: 5
+  # 同一个猎人对同一个目标,多少天内只发一次赏金
+  same-target-cooldown-days: 7
