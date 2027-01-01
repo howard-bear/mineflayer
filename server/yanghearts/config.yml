@@ -6,12 +6,14 @@ hearts:
   fight-window-seconds: 60
   ai-names: [XiaoMai, MaiDou, MaiNiang]
 railgun:
-  range: 48            # 能瞄多远
+  range: 96            # 能瞄多远
   cooldown-seconds: 3  # 连续使用的最短间隔
-  count: 30            # 一次落下多少颗 TNT
-  radius: 12           # 打击范围半径(格)
-  spread-ticks: 40     # 这些 TNT 在多长时间内陆续落下(20 = 1 秒)
-  drop-height: 20      # TNT 从目标上方多高落下
-  fuse-ticks: 50       # 多久后爆炸(20 = 1 秒)
+  radius: 32           # 打击范围半径(格);直径约 65 格
+  ring-gap: 4          # 每一圈之间隔几格
+  tnt-gap: 4           # 同一圈上每颗 TNT 隔几格
+  wave-ticks: 8        # 每隔多久向外扩一圈(20 = 1 秒)
+  warn-ticks: 30       # 开炸前的预警时间(光柱、红圈、屏幕提示)
+  drop-height: 20      # TNT 从地面上方多高落下
+  fuse-ticks: 50       # 落下后多久爆炸
   power: 2.0           # 爆炸威力(普通 TNT 是 4)
   protect-seconds: 10  # 被炸到后多少秒不受任何伤害
