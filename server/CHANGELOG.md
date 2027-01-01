@@ -11496,3 +11496,21 @@ systemctl disable --now mc-relay-legacy && ufw delete allow <新口>/udp
 - **没验证到**:没有真人实际坐船跑过全程,手感(弯道好不好过、分岔内圈值不值)要真人试了才知道。
 
 **回滚**:把 v8 拷回 `world/datapacks/yangyang-portal.zip` 后 `minecraft:reload`(规则回到绕圈);空中的新赛道不影响旧赛道,要拆可按 `cmds_build.txt` 的范围清空 y259–276。
+
+---
+
+## 2027-01-01 09:32–09:34 JST 🧱 打开命令方块(已重启)
+
+**为什么**:Owner 要求"把命令方块的使用权限打开"。
+
+**改了什么**:`server.properties` 的 `enable-command-block` `false` → `true`。这个开关只有重启才生效:09:32 通知后重启(当时只有 3 个 AI 玩家在线),09:33:10 启动完成(41.0 秒)。
+
+**谁能用**:只有管理员(OP)在创造模式下才能放置和编辑命令方块,普通玩家不能。目前 OP 是 3 个账号。命令方块里的指令以最高权限执行,所以**OP 账号的登录密码不能弱**(服务器不验正版,名字谁都能填,全靠登录插件的密码挡)。
+
+**备份**:`/var/backups/minecraft/cmdblock-20270101/server.properties`。
+
+**验证**:重启后放了一个循环命令方块给计分板加数,3 秒后读到 70(说明确实在执行),随后拆掉并清掉测试计分。领地 23 块照常载入,旧版入口、mcguard、总分榜定时器都在跑,唯一 ERROR 仍是老的 MCCinema,TPS 20。
+
+**附注**:之前 yangyang-portal 用"交互实体 + tick 函数"是因为命令方块关着;现在开了,以前的做法不用改,继续有效。
+
+**回滚**:把备份的 `server.properties` 拷回(或把该项改回 `false`),重启。
